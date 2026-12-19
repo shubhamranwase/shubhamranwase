@@ -1,0 +1,1236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="steam-wheels-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 296" role="img" aria-label="Mechanically accurate coupled steam locomotive driving wheels with Walschaerts valve gear">
+<defs>
+  <style id="kinematic-css">
+    
+          :root { --dur: 2.40s; --delay: 0s; }
+          @keyframes wheel1Spin {
+            0%   { transform: translate(214px,152px) rotate(360deg); }
+            100% { transform: translate(214px,152px) rotate(0deg); }
+          }
+          @keyframes wheel2Spin {
+            0%   { transform: translate(490px,152px) rotate(360deg); }
+            100% { transform: translate(490px,152px) rotate(0deg); }
+          }
+          @keyframes railRoll {
+            0%   { transform: translate(0px,0px); }
+            100% { transform: translate(84.8230px,0px); }
+          }
+          @keyframes couplingMove { 0%{transform:translate(252.00px,152.00px);}
+1.389%{transform:translate(251.86px,148.69px);}
+2.778%{transform:translate(251.42px,145.40px);}
+4.167%{transform:translate(250.71px,142.16px);}
+5.556%{transform:translate(249.71px,139.00px);}
+6.944%{transform:translate(248.44px,135.94px);}
+8.333%{transform:translate(246.91px,133.00px);}
+9.722%{transform:translate(245.13px,130.20px);}
+11.111%{transform:translate(243.11px,127.57px);}
+12.5%{transform:translate(240.87px,125.13px);}
+13.889%{transform:translate(238.43px,122.89px);}
+15.278%{transform:translate(235.80px,120.87px);}
+16.667%{transform:translate(233.00px,119.09px);}
+18.056%{transform:translate(230.06px,117.56px);}
+19.444%{transform:translate(227.00px,116.29px);}
+20.833%{transform:translate(223.84px,115.29px);}
+22.222%{transform:translate(220.60px,114.58px);}
+23.611%{transform:translate(217.31px,114.14px);}
+25%{transform:translate(214.00px,114.00px);}
+26.389%{transform:translate(210.69px,114.14px);}
+27.778%{transform:translate(207.40px,114.58px);}
+29.167%{transform:translate(204.16px,115.29px);}
+30.556%{transform:translate(201.00px,116.29px);}
+31.944%{transform:translate(197.94px,117.56px);}
+33.333%{transform:translate(195.00px,119.09px);}
+34.722%{transform:translate(192.20px,120.87px);}
+36.111%{transform:translate(189.57px,122.89px);}
+37.5%{transform:translate(187.13px,125.13px);}
+38.889%{transform:translate(184.89px,127.57px);}
+40.278%{transform:translate(182.87px,130.20px);}
+41.667%{transform:translate(181.09px,133.00px);}
+43.056%{transform:translate(179.56px,135.94px);}
+44.444%{transform:translate(178.29px,139.00px);}
+45.833%{transform:translate(177.29px,142.16px);}
+47.222%{transform:translate(176.58px,145.40px);}
+48.611%{transform:translate(176.14px,148.69px);}
+50%{transform:translate(176.00px,152.00px);}
+51.389%{transform:translate(176.14px,155.31px);}
+52.778%{transform:translate(176.58px,158.60px);}
+54.167%{transform:translate(177.29px,161.84px);}
+55.556%{transform:translate(178.29px,165.00px);}
+56.944%{transform:translate(179.56px,168.06px);}
+58.333%{transform:translate(181.09px,171.00px);}
+59.722%{transform:translate(182.87px,173.80px);}
+61.111%{transform:translate(184.89px,176.43px);}
+62.5%{transform:translate(187.13px,178.87px);}
+63.889%{transform:translate(189.57px,181.11px);}
+65.278%{transform:translate(192.20px,183.13px);}
+66.667%{transform:translate(195.00px,184.91px);}
+68.056%{transform:translate(197.94px,186.44px);}
+69.444%{transform:translate(201.00px,187.71px);}
+70.833%{transform:translate(204.16px,188.71px);}
+72.222%{transform:translate(207.40px,189.42px);}
+73.611%{transform:translate(210.69px,189.86px);}
+75%{transform:translate(214.00px,190.00px);}
+76.389%{transform:translate(217.31px,189.86px);}
+77.778%{transform:translate(220.60px,189.42px);}
+79.167%{transform:translate(223.84px,188.71px);}
+80.556%{transform:translate(227.00px,187.71px);}
+81.944%{transform:translate(230.06px,186.44px);}
+83.333%{transform:translate(233.00px,184.91px);}
+84.722%{transform:translate(235.80px,183.13px);}
+86.111%{transform:translate(238.43px,181.11px);}
+87.5%{transform:translate(240.87px,178.87px);}
+88.889%{transform:translate(243.11px,176.43px);}
+90.278%{transform:translate(245.13px,173.80px);}
+91.667%{transform:translate(246.91px,171.00px);}
+93.056%{transform:translate(248.44px,168.06px);}
+94.444%{transform:translate(249.71px,165.00px);}
+95.833%{transform:translate(250.71px,161.84px);}
+97.222%{transform:translate(251.42px,158.60px);}
+98.611%{transform:translate(251.86px,155.31px);}
+100%{transform:translate(252.00px,152.00px);}
+ }
+          @keyframes crossheadMove { 0%{transform:translate(188.00px,152.00px);}
+1.389%{transform:translate(187.87px,152.00px);}
+2.778%{transform:translate(187.49px,152.00px);}
+4.167%{transform:translate(186.85px,152.00px);}
+5.556%{transform:translate(185.96px,152.00px);}
+6.944%{transform:translate(184.82px,152.00px);}
+8.333%{transform:translate(183.44px,152.00px);}
+9.722%{transform:translate(181.83px,152.00px);}
+11.111%{transform:translate(179.99px,152.00px);}
+12.5%{transform:translate(177.93px,152.00px);}
+13.889%{transform:translate(175.67px,152.00px);}
+15.278%{transform:translate(173.22px,152.00px);}
+16.667%{transform:translate(170.60px,152.00px);}
+18.056%{transform:translate(167.81px,152.00px);}
+19.444%{transform:translate(164.88px,152.00px);}
+20.833%{transform:translate(161.82px,152.00px);}
+22.222%{transform:translate(158.66px,152.00px);}
+23.611%{transform:translate(155.43px,152.00px);}
+25%{transform:translate(152.13px,152.00px);}
+26.389%{transform:translate(148.80px,152.00px);}
+27.778%{transform:translate(145.47px,152.00px);}
+29.167%{transform:translate(142.15px,152.00px);}
+30.556%{transform:translate(138.88px,152.00px);}
+31.944%{transform:translate(135.69px,152.00px);}
+33.333%{transform:translate(132.60px,152.00px);}
+34.722%{transform:translate(129.63px,152.00px);}
+36.111%{transform:translate(126.82px,152.00px);}
+37.5%{transform:translate(124.19px,152.00px);}
+38.889%{transform:translate(121.77px,152.00px);}
+40.278%{transform:translate(119.57px,152.00px);}
+41.667%{transform:translate(117.62px,152.00px);}
+43.056%{transform:translate(115.94px,152.00px);}
+44.444%{transform:translate(114.54px,152.00px);}
+45.833%{transform:translate(113.44px,152.00px);}
+47.222%{transform:translate(112.64px,152.00px);}
+48.611%{transform:translate(112.16px,152.00px);}
+50%{transform:translate(112.00px,152.00px);}
+51.389%{transform:translate(112.16px,152.00px);}
+52.778%{transform:translate(112.64px,152.00px);}
+54.167%{transform:translate(113.44px,152.00px);}
+55.556%{transform:translate(114.54px,152.00px);}
+56.944%{transform:translate(115.94px,152.00px);}
+58.333%{transform:translate(117.62px,152.00px);}
+59.722%{transform:translate(119.57px,152.00px);}
+61.111%{transform:translate(121.77px,152.00px);}
+62.5%{transform:translate(124.19px,152.00px);}
+63.889%{transform:translate(126.82px,152.00px);}
+65.278%{transform:translate(129.63px,152.00px);}
+66.667%{transform:translate(132.60px,152.00px);}
+68.056%{transform:translate(135.69px,152.00px);}
+69.444%{transform:translate(138.88px,152.00px);}
+70.833%{transform:translate(142.15px,152.00px);}
+72.222%{transform:translate(145.47px,152.00px);}
+73.611%{transform:translate(148.80px,152.00px);}
+75%{transform:translate(152.13px,152.00px);}
+76.389%{transform:translate(155.43px,152.00px);}
+77.778%{transform:translate(158.66px,152.00px);}
+79.167%{transform:translate(161.82px,152.00px);}
+80.556%{transform:translate(164.88px,152.00px);}
+81.944%{transform:translate(167.81px,152.00px);}
+83.333%{transform:translate(170.60px,152.00px);}
+84.722%{transform:translate(173.22px,152.00px);}
+86.111%{transform:translate(175.67px,152.00px);}
+87.5%{transform:translate(177.93px,152.00px);}
+88.889%{transform:translate(179.99px,152.00px);}
+90.278%{transform:translate(181.83px,152.00px);}
+91.667%{transform:translate(183.44px,152.00px);}
+93.056%{transform:translate(184.82px,152.00px);}
+94.444%{transform:translate(185.96px,152.00px);}
+95.833%{transform:translate(186.85px,152.00px);}
+97.222%{transform:translate(187.49px,152.00px);}
+98.611%{transform:translate(187.87px,152.00px);}
+100%{transform:translate(188.00px,152.00px);}
+ }
+          @keyframes mainRodMove { 0%{transform:translate(188.00px,152.00px) rotate(0.000deg);}
+1.389%{transform:translate(187.87px,152.00px) rotate(-0.558deg);}
+2.778%{transform:translate(187.49px,152.00px) rotate(-1.112deg);}
+4.167%{transform:translate(186.85px,152.00px) rotate(-1.658deg);}
+5.556%{transform:translate(185.96px,152.00px) rotate(-2.191deg);}
+6.944%{transform:translate(184.82px,152.00px) rotate(-2.707deg);}
+8.333%{transform:translate(183.44px,152.00px) rotate(-3.203deg);}
+9.722%{transform:translate(181.83px,152.00px) rotate(-3.676deg);}
+11.111%{transform:translate(179.99px,152.00px) rotate(-4.120deg);}
+12.5%{transform:translate(177.93px,152.00px) rotate(-4.533deg);}
+13.889%{transform:translate(175.67px,152.00px) rotate(-4.911deg);}
+15.278%{transform:translate(173.22px,152.00px) rotate(-5.253deg);}
+16.667%{transform:translate(170.60px,152.00px) rotate(-5.554deg);}
+18.056%{transform:translate(167.81px,152.00px) rotate(-5.814deg);}
+19.444%{transform:translate(164.88px,152.00px) rotate(-6.029deg);}
+20.833%{transform:translate(161.82px,152.00px) rotate(-6.198deg);}
+22.222%{transform:translate(158.66px,152.00px) rotate(-6.319deg);}
+23.611%{transform:translate(155.43px,152.00px) rotate(-6.393deg);}
+25%{transform:translate(152.13px,152.00px) rotate(-6.417deg);}
+26.389%{transform:translate(148.80px,152.00px) rotate(-6.393deg);}
+27.778%{transform:translate(145.47px,152.00px) rotate(-6.319deg);}
+29.167%{transform:translate(142.15px,152.00px) rotate(-6.198deg);}
+30.556%{transform:translate(138.88px,152.00px) rotate(-6.029deg);}
+31.944%{transform:translate(135.69px,152.00px) rotate(-5.814deg);}
+33.333%{transform:translate(132.60px,152.00px) rotate(-5.554deg);}
+34.722%{transform:translate(129.63px,152.00px) rotate(-5.253deg);}
+36.111%{transform:translate(126.82px,152.00px) rotate(-4.911deg);}
+37.5%{transform:translate(124.19px,152.00px) rotate(-4.533deg);}
+38.889%{transform:translate(121.77px,152.00px) rotate(-4.120deg);}
+40.278%{transform:translate(119.57px,152.00px) rotate(-3.676deg);}
+41.667%{transform:translate(117.62px,152.00px) rotate(-3.203deg);}
+43.056%{transform:translate(115.94px,152.00px) rotate(-2.707deg);}
+44.444%{transform:translate(114.54px,152.00px) rotate(-2.191deg);}
+45.833%{transform:translate(113.44px,152.00px) rotate(-1.658deg);}
+47.222%{transform:translate(112.64px,152.00px) rotate(-1.112deg);}
+48.611%{transform:translate(112.16px,152.00px) rotate(-0.558deg);}
+50%{transform:translate(112.00px,152.00px) rotate(0.000deg);}
+51.389%{transform:translate(112.16px,152.00px) rotate(0.558deg);}
+52.778%{transform:translate(112.64px,152.00px) rotate(1.112deg);}
+54.167%{transform:translate(113.44px,152.00px) rotate(1.658deg);}
+55.556%{transform:translate(114.54px,152.00px) rotate(2.191deg);}
+56.944%{transform:translate(115.94px,152.00px) rotate(2.707deg);}
+58.333%{transform:translate(117.62px,152.00px) rotate(3.203deg);}
+59.722%{transform:translate(119.57px,152.00px) rotate(3.676deg);}
+61.111%{transform:translate(121.77px,152.00px) rotate(4.120deg);}
+62.5%{transform:translate(124.19px,152.00px) rotate(4.533deg);}
+63.889%{transform:translate(126.82px,152.00px) rotate(4.911deg);}
+65.278%{transform:translate(129.63px,152.00px) rotate(5.253deg);}
+66.667%{transform:translate(132.60px,152.00px) rotate(5.554deg);}
+68.056%{transform:translate(135.69px,152.00px) rotate(5.814deg);}
+69.444%{transform:translate(138.88px,152.00px) rotate(6.029deg);}
+70.833%{transform:translate(142.15px,152.00px) rotate(6.198deg);}
+72.222%{transform:translate(145.47px,152.00px) rotate(6.319deg);}
+73.611%{transform:translate(148.80px,152.00px) rotate(6.393deg);}
+75%{transform:translate(152.13px,152.00px) rotate(6.417deg);}
+76.389%{transform:translate(155.43px,152.00px) rotate(6.393deg);}
+77.778%{transform:translate(158.66px,152.00px) rotate(6.319deg);}
+79.167%{transform:translate(161.82px,152.00px) rotate(6.198deg);}
+80.556%{transform:translate(164.88px,152.00px) rotate(6.029deg);}
+81.944%{transform:translate(167.81px,152.00px) rotate(5.814deg);}
+83.333%{transform:translate(170.60px,152.00px) rotate(5.554deg);}
+84.722%{transform:translate(173.22px,152.00px) rotate(5.253deg);}
+86.111%{transform:translate(175.67px,152.00px) rotate(4.911deg);}
+87.5%{transform:translate(177.93px,152.00px) rotate(4.533deg);}
+88.889%{transform:translate(179.99px,152.00px) rotate(4.120deg);}
+90.278%{transform:translate(181.83px,152.00px) rotate(3.676deg);}
+91.667%{transform:translate(183.44px,152.00px) rotate(3.203deg);}
+93.056%{transform:translate(184.82px,152.00px) rotate(2.707deg);}
+94.444%{transform:translate(185.96px,152.00px) rotate(2.191deg);}
+95.833%{transform:translate(186.85px,152.00px) rotate(1.658deg);}
+97.222%{transform:translate(187.49px,152.00px) rotate(1.112deg);}
+98.611%{transform:translate(187.87px,152.00px) rotate(0.558deg);}
+100%{transform:translate(188.00px,152.00px) rotate(0.000deg);}
+ }
+          
+          @keyframes expLinkMove { 0%{transform:translate(348px,98px) rotate(-2.090deg);}
+1.389%{transform:translate(348px,98px) rotate(-3.994deg);}
+2.778%{transform:translate(348px,98px) rotate(-5.870deg);}
+4.167%{transform:translate(348px,98px) rotate(-7.705deg);}
+5.556%{transform:translate(348px,98px) rotate(-9.488deg);}
+6.944%{transform:translate(348px,98px) rotate(-11.204deg);}
+8.333%{transform:translate(348px,98px) rotate(-12.841deg);}
+9.722%{transform:translate(348px,98px) rotate(-14.386deg);}
+11.111%{transform:translate(348px,98px) rotate(-15.827deg);}
+12.5%{transform:translate(348px,98px) rotate(-17.153deg);}
+13.889%{transform:translate(348px,98px) rotate(-18.352deg);}
+15.278%{transform:translate(348px,98px) rotate(-19.415deg);}
+16.667%{transform:translate(348px,98px) rotate(-20.333deg);}
+18.056%{transform:translate(348px,98px) rotate(-21.099deg);}
+19.444%{transform:translate(348px,98px) rotate(-21.708deg);}
+20.833%{transform:translate(348px,98px) rotate(-22.157deg);}
+22.222%{transform:translate(348px,98px) rotate(-22.444deg);}
+23.611%{transform:translate(348px,98px) rotate(-22.568deg);}
+25%{transform:translate(348px,98px) rotate(-22.531deg);}
+26.389%{transform:translate(348px,98px) rotate(-22.337deg);}
+27.778%{transform:translate(348px,98px) rotate(-21.989deg);}
+29.167%{transform:translate(348px,98px) rotate(-21.493deg);}
+30.556%{transform:translate(348px,98px) rotate(-20.855deg);}
+31.944%{transform:translate(348px,98px) rotate(-20.081deg);}
+33.333%{transform:translate(348px,98px) rotate(-19.177deg);}
+34.722%{transform:translate(348px,98px) rotate(-18.151deg);}
+36.111%{transform:translate(348px,98px) rotate(-17.010deg);}
+37.5%{transform:translate(348px,98px) rotate(-15.760deg);}
+38.889%{transform:translate(348px,98px) rotate(-14.408deg);}
+40.278%{transform:translate(348px,98px) rotate(-12.962deg);}
+41.667%{transform:translate(348px,98px) rotate(-11.429deg);}
+43.056%{transform:translate(348px,98px) rotate(-9.815deg);}
+44.444%{transform:translate(348px,98px) rotate(-8.130deg);}
+45.833%{transform:translate(348px,98px) rotate(-6.381deg);}
+47.222%{transform:translate(348px,98px) rotate(-4.578deg);}
+48.611%{transform:translate(348px,98px) rotate(-2.729deg);}
+50%{transform:translate(348px,98px) rotate(-0.845deg);}
+51.389%{transform:translate(348px,98px) rotate(1.062deg);}
+52.778%{transform:translate(348px,98px) rotate(2.979deg);}
+54.167%{transform:translate(348px,98px) rotate(4.893deg);}
+55.556%{transform:translate(348px,98px) rotate(6.790deg);}
+56.944%{transform:translate(348px,98px) rotate(8.652deg);}
+58.333%{transform:translate(348px,98px) rotate(10.463deg);}
+59.722%{transform:translate(348px,98px) rotate(12.205deg);}
+61.111%{transform:translate(348px,98px) rotate(13.860deg);}
+62.5%{transform:translate(348px,98px) rotate(15.409deg);}
+63.889%{transform:translate(348px,98px) rotate(16.835deg);}
+65.278%{transform:translate(348px,98px) rotate(18.121deg);}
+66.667%{transform:translate(348px,98px) rotate(19.250deg);}
+68.056%{transform:translate(348px,98px) rotate(20.209deg);}
+69.444%{transform:translate(348px,98px) rotate(20.987deg);}
+70.833%{transform:translate(348px,98px) rotate(21.574deg);}
+72.222%{transform:translate(348px,98px) rotate(21.964deg);}
+73.611%{transform:translate(348px,98px) rotate(22.155deg);}
+75%{transform:translate(348px,98px) rotate(22.145deg);}
+76.389%{transform:translate(348px,98px) rotate(21.938deg);}
+77.778%{transform:translate(348px,98px) rotate(21.539deg);}
+79.167%{transform:translate(348px,98px) rotate(20.955deg);}
+80.556%{transform:translate(348px,98px) rotate(20.194deg);}
+81.944%{transform:translate(348px,98px) rotate(19.268deg);}
+83.333%{transform:translate(348px,98px) rotate(18.188deg);}
+84.722%{transform:translate(348px,98px) rotate(16.966deg);}
+86.111%{transform:translate(348px,98px) rotate(15.615deg);}
+87.5%{transform:translate(348px,98px) rotate(14.148deg);}
+88.889%{transform:translate(348px,98px) rotate(12.578deg);}
+90.278%{transform:translate(348px,98px) rotate(10.920deg);}
+91.667%{transform:translate(348px,98px) rotate(9.185deg);}
+93.056%{transform:translate(348px,98px) rotate(7.387deg);}
+94.444%{transform:translate(348px,98px) rotate(5.540deg);}
+95.833%{transform:translate(348px,98px) rotate(3.655deg);}
+97.222%{transform:translate(348px,98px) rotate(1.747deg);}
+98.611%{transform:translate(348px,98px) rotate(-0.173deg);}
+100%{transform:translate(348px,98px) rotate(-2.090deg);}
+ }
+          @keyframes eccRodMove { 0%{transform:translate(349.82px,147.97px) rotate(9.331deg);}
+1.389%{transform:translate(351.48px,147.88px) rotate(9.338deg);}
+2.778%{transform:translate(353.11px,147.74px) rotate(9.307deg);}
+4.167%{transform:translate(354.70px,147.55px) rotate(9.238deg);}
+5.556%{transform:translate(356.24px,147.32px) rotate(9.129deg);}
+6.944%{transform:translate(357.71px,147.05px) rotate(8.980deg);}
+8.333%{transform:translate(359.11px,146.75px) rotate(8.789deg);}
+9.722%{transform:translate(360.42px,146.43px) rotate(8.555deg);}
+11.111%{transform:translate(361.64px,146.10px) rotate(8.277deg);}
+12.5%{transform:translate(362.75px,145.78px) rotate(7.955deg);}
+13.889%{transform:translate(363.74px,145.46px) rotate(7.587deg);}
+15.278%{transform:translate(364.62px,145.16px) rotate(7.174deg);}
+16.667%{transform:translate(365.37px,144.88px) rotate(6.717deg);}
+18.056%{transform:translate(366.00px,144.65px) rotate(6.216deg);}
+19.444%{transform:translate(366.49px,144.45px) rotate(5.674deg);}
+20.833%{transform:translate(366.86px,144.31px) rotate(5.093deg);}
+22.222%{transform:translate(367.09px,144.21px) rotate(4.476deg);}
+23.611%{transform:translate(367.19px,144.17px) rotate(3.828deg);}
+25%{transform:translate(367.16px,144.18px) rotate(3.154deg);}
+26.389%{transform:translate(367.00px,144.25px) rotate(2.459deg);}
+27.778%{transform:translate(366.72px,144.36px) rotate(1.750deg);}
+29.167%{transform:translate(366.32px,144.52px) rotate(1.032deg);}
+30.556%{transform:translate(365.80px,144.72px) rotate(0.314deg);}
+31.944%{transform:translate(365.17px,144.96px) rotate(-0.399deg);}
+33.333%{transform:translate(364.42px,145.23px) rotate(-1.099deg);}
+34.722%{transform:translate(363.58px,145.51px) rotate(-1.779deg);}
+36.111%{transform:translate(362.63px,145.81px) rotate(-2.431deg);}
+37.5%{transform:translate(361.58px,146.12px) rotate(-3.049deg);}
+38.889%{transform:translate(360.44px,146.43px) rotate(-3.625deg);}
+40.278%{transform:translate(359.22px,146.73px) rotate(-4.154deg);}
+41.667%{transform:translate(357.91px,147.01px) rotate(-4.628deg);}
+43.056%{transform:translate(356.52px,147.27px) rotate(-5.043deg);}
+44.444%{transform:translate(355.07px,147.50px) rotate(-5.393deg);}
+45.833%{transform:translate(353.56px,147.69px) rotate(-5.673deg);}
+47.222%{transform:translate(351.99px,147.84px) rotate(-5.880deg);}
+48.611%{transform:translate(350.38px,147.94px) rotate(-6.009deg);}
+50%{transform:translate(348.74px,147.99px) rotate(-6.059deg);}
+51.389%{transform:translate(347.07px,147.99px) rotate(-6.028deg);}
+52.778%{transform:translate(345.40px,147.93px) rotate(-5.917deg);}
+54.167%{transform:translate(343.73px,147.82px) rotate(-5.725deg);}
+55.556%{transform:translate(342.09px,147.65px) rotate(-5.455deg);}
+56.944%{transform:translate(340.48px,147.43px) rotate(-5.109deg);}
+58.333%{transform:translate(338.92px,147.17px) rotate(-4.693deg);}
+59.722%{transform:translate(337.43px,146.87px) rotate(-4.212deg);}
+61.111%{transform:translate(336.02px,146.54px) rotate(-3.672deg);}
+62.5%{transform:translate(334.71px,146.20px) rotate(-3.082deg);}
+63.889%{transform:translate(333.52px,145.86px) rotate(-2.449deg);}
+65.278%{transform:translate(332.45px,145.52px) rotate(-1.782deg);}
+66.667%{transform:translate(331.52px,145.20px) rotate(-1.091deg);}
+68.056%{transform:translate(330.73px,144.92px) rotate(-0.384deg);}
+69.444%{transform:translate(330.09px,144.68px) rotate(0.330deg);}
+70.833%{transform:translate(329.61px,144.50px) rotate(1.043deg);}
+72.222%{transform:translate(329.30px,144.37px) rotate(1.747deg);}
+73.611%{transform:translate(329.14px,144.31px) rotate(2.435deg);}
+75%{transform:translate(329.15px,144.31px) rotate(3.103deg);}
+76.389%{transform:translate(329.32px,144.38px) rotate(3.744deg);}
+77.778%{transform:translate(329.64px,144.51px) rotate(4.357deg);}
+79.167%{transform:translate(330.12px,144.69px) rotate(4.937deg);}
+80.556%{transform:translate(330.74px,144.93px) rotate(5.482deg);}
+81.944%{transform:translate(331.50px,145.20px) rotate(5.993deg);}
+83.333%{transform:translate(332.39px,145.50px) rotate(6.466deg);}
+84.722%{transform:translate(333.41px,145.82px) rotate(6.903deg);}
+86.111%{transform:translate(334.54px,146.15px) rotate(7.303deg);}
+87.5%{transform:translate(335.78px,146.48px) rotate(7.667deg);}
+88.889%{transform:translate(337.11px,146.80px) rotate(7.994deg);}
+90.278%{transform:translate(338.53px,147.09px) rotate(8.285deg);}
+91.667%{transform:translate(340.02px,147.36px) rotate(8.540deg);}
+93.056%{transform:translate(341.57px,147.59px) rotate(8.760deg);}
+94.444%{transform:translate(343.17px,147.77px) rotate(8.945deg);}
+95.833%{transform:translate(344.81px,147.90px) rotate(9.095deg);}
+97.222%{transform:translate(346.48px,147.98px) rotate(9.209deg);}
+98.611%{transform:translate(348.15px,148.00px) rotate(9.288deg);}
+100%{transform:translate(349.82px,147.97px) rotate(9.331deg);}
+ }
+          @keyframes radRodMove { 0%{transform:translate(349.10px,114.47px) rotate(3.237deg);}
+1.389%{transform:translate(349.65px,114.43px) rotate(3.236deg);}
+2.778%{transform:translate(350.18px,114.36px) rotate(3.233deg);}
+4.167%{transform:translate(350.71px,114.28px) rotate(3.230deg);}
+5.556%{transform:translate(351.21px,114.19px) rotate(3.226deg);}
+6.944%{transform:translate(351.69px,114.09px) rotate(3.221deg);}
+8.333%{transform:translate(352.15px,113.98px) rotate(3.215deg);}
+9.722%{transform:translate(352.58px,113.86px) rotate(3.208deg);}
+11.111%{transform:translate(352.98px,113.74px) rotate(3.201deg);}
+12.5%{transform:translate(353.34px,113.62px) rotate(3.194deg);}
+13.889%{transform:translate(353.67px,113.50px) rotate(3.186deg);}
+15.278%{transform:translate(353.95px,113.40px) rotate(3.179deg);}
+16.667%{transform:translate(354.20px,113.30px) rotate(3.172deg);}
+18.056%{transform:translate(354.40px,113.21px) rotate(3.165deg);}
+19.444%{transform:translate(354.57px,113.15px) rotate(3.159deg);}
+20.833%{transform:translate(354.68px,113.09px) rotate(3.155deg);}
+22.222%{transform:translate(354.76px,113.06px) rotate(3.151deg);}
+23.611%{transform:translate(354.79px,113.05px) rotate(3.147deg);}
+25%{transform:translate(354.78px,113.05px) rotate(3.145deg);}
+26.389%{transform:translate(354.73px,113.07px) rotate(3.143deg);}
+27.778%{transform:translate(354.64px,113.11px) rotate(3.142deg);}
+29.167%{transform:translate(354.51px,113.17px) rotate(3.141deg);}
+30.556%{transform:translate(354.34px,113.24px) rotate(3.141deg);}
+31.944%{transform:translate(354.13px,113.33px) rotate(3.141deg);}
+33.333%{transform:translate(353.89px,113.42px) rotate(3.142deg);}
+34.722%{transform:translate(353.61px,113.52px) rotate(3.143deg);}
+36.111%{transform:translate(353.30px,113.63px) rotate(3.145deg);}
+37.5%{transform:translate(352.96px,113.74px) rotate(3.147deg);}
+38.889%{transform:translate(352.59px,113.86px) rotate(3.150deg);}
+40.278%{transform:translate(352.19px,113.97px) rotate(3.154deg);}
+41.667%{transform:translate(351.76px,114.07px) rotate(3.160deg);}
+43.056%{transform:translate(351.30px,114.17px) rotate(3.166deg);}
+44.444%{transform:translate(350.83px,114.26px) rotate(3.174deg);}
+45.833%{transform:translate(350.33px,114.34px) rotate(3.183deg);}
+47.222%{transform:translate(349.81px,114.41px) rotate(3.193deg);}
+48.611%{transform:translate(349.28px,114.46px) rotate(3.204deg);}
+50%{transform:translate(348.74px,114.49px) rotate(3.216deg);}
+51.389%{transform:translate(348.19px,114.51px) rotate(3.228deg);}
+52.778%{transform:translate(347.64px,114.50px) rotate(3.239deg);}
+54.167%{transform:translate(347.09px,114.48px) rotate(3.250deg);}
+55.556%{transform:translate(346.54px,114.44px) rotate(3.260deg);}
+56.944%{transform:translate(346.01px,114.39px) rotate(3.268deg);}
+58.333%{transform:translate(345.49px,114.32px) rotate(3.275deg);}
+59.722%{transform:translate(345.00px,114.23px) rotate(3.279deg);}
+61.111%{transform:translate(344.53px,114.14px) rotate(3.281deg);}
+62.5%{transform:translate(344.10px,114.04px) rotate(3.281deg);}
+63.889%{transform:translate(343.70px,113.94px) rotate(3.278deg);}
+65.278%{transform:translate(343.34px,113.84px) rotate(3.274deg);}
+66.667%{transform:translate(343.03px,113.74px) rotate(3.269deg);}
+68.056%{transform:translate(342.77px,113.66px) rotate(3.262deg);}
+69.444%{transform:translate(342.55px,113.58px) rotate(3.255deg);}
+70.833%{transform:translate(342.40px,113.53px) rotate(3.247deg);}
+72.222%{transform:translate(342.29px,113.49px) rotate(3.240deg);}
+73.611%{transform:translate(342.24px,113.47px) rotate(3.234deg);}
+75%{transform:translate(342.24px,113.47px) rotate(3.228deg);}
+76.389%{transform:translate(342.30px,113.49px) rotate(3.224deg);}
+77.778%{transform:translate(342.40px,113.53px) rotate(3.221deg);}
+79.167%{transform:translate(342.56px,113.59px) rotate(3.219deg);}
+80.556%{transform:translate(342.77px,113.66px) rotate(3.218deg);}
+81.944%{transform:translate(343.02px,113.74px) rotate(3.218deg);}
+83.333%{transform:translate(343.32px,113.83px) rotate(3.218deg);}
+84.722%{transform:translate(343.66px,113.93px) rotate(3.220deg);}
+86.111%{transform:translate(344.04px,114.02px) rotate(3.222deg);}
+87.5%{transform:translate(344.45px,114.12px) rotate(3.224deg);}
+88.889%{transform:translate(344.89px,114.21px) rotate(3.226deg);}
+90.278%{transform:translate(345.36px,114.30px) rotate(3.229deg);}
+91.667%{transform:translate(345.86px,114.37px) rotate(3.231deg);}
+93.056%{transform:translate(346.37px,114.43px) rotate(3.233deg);}
+94.444%{transform:translate(346.90px,114.47px) rotate(3.235deg);}
+95.833%{transform:translate(347.44px,114.50px) rotate(3.236deg);}
+97.222%{transform:translate(347.99px,114.51px) rotate(3.237deg);}
+98.611%{transform:translate(348.55px,114.50px) rotate(3.237deg);}
+100%{transform:translate(349.10px,114.47px) rotate(3.237deg);}
+ }
+          @keyframes combMove { 0%{transform:translate(80.33px,110.00px) rotate(-23.549deg);}
+1.389%{transform:translate(80.79px,110.00px) rotate(-23.076deg);}
+2.778%{transform:translate(81.20px,110.00px) rotate(-22.435deg);}
+4.167%{transform:translate(81.56px,110.00px) rotate(-21.633deg);}
+5.556%{transform:translate(81.88px,110.00px) rotate(-20.678deg);}
+6.944%{transform:translate(82.15px,110.00px) rotate(-19.582deg);}
+8.333%{transform:translate(82.36px,110.00px) rotate(-18.352deg);}
+9.722%{transform:translate(82.52px,110.00px) rotate(-16.999deg);}
+11.111%{transform:translate(82.62px,110.00px) rotate(-15.534deg);}
+12.5%{transform:translate(82.66px,110.00px) rotate(-13.966deg);}
+13.889%{transform:translate(82.65px,110.00px) rotate(-12.305deg);}
+15.278%{transform:translate(82.57px,110.00px) rotate(-10.560deg);}
+16.667%{transform:translate(82.44px,110.00px) rotate(-8.742deg);}
+18.056%{transform:translate(82.25px,110.00px) rotate(-6.860deg);}
+19.444%{transform:translate(82.01px,110.00px) rotate(-4.924deg);}
+20.833%{transform:translate(81.71px,110.00px) rotate(-2.943deg);}
+22.222%{transform:translate(81.37px,110.00px) rotate(-0.929deg);}
+23.611%{transform:translate(80.97px,110.00px) rotate(1.108deg);}
+25%{transform:translate(80.53px,110.00px) rotate(3.155deg);}
+26.389%{transform:translate(80.06px,110.00px) rotate(5.201deg);}
+27.778%{transform:translate(79.54px,110.00px) rotate(7.232deg);}
+29.167%{transform:translate(78.99px,110.00px) rotate(9.233deg);}
+30.556%{transform:translate(78.42px,110.00px) rotate(11.189deg);}
+31.944%{transform:translate(77.83px,110.00px) rotate(13.084deg);}
+33.333%{transform:translate(77.22px,110.00px) rotate(14.901deg);}
+34.722%{transform:translate(76.59px,110.00px) rotate(16.623deg);}
+36.111%{transform:translate(75.96px,110.00px) rotate(18.234deg);}
+37.5%{transform:translate(75.33px,110.00px) rotate(19.715deg);}
+38.889%{transform:translate(74.69px,110.00px) rotate(21.050deg);}
+40.278%{transform:translate(74.06px,110.00px) rotate(22.224deg);}
+41.667%{transform:translate(73.44px,110.00px) rotate(23.221deg);}
+43.056%{transform:translate(72.83px,110.00px) rotate(24.030deg);}
+44.444%{transform:translate(72.24px,110.00px) rotate(24.640deg);}
+45.833%{transform:translate(71.67px,110.00px) rotate(25.041deg);}
+47.222%{transform:translate(71.12px,110.00px) rotate(25.228deg);}
+48.611%{transform:translate(70.60px,110.00px) rotate(25.197deg);}
+50%{transform:translate(70.11px,110.00px) rotate(24.948deg);}
+51.389%{transform:translate(69.65px,110.00px) rotate(24.481deg);}
+52.778%{transform:translate(69.23px,110.00px) rotate(23.803deg);}
+54.167%{transform:translate(68.86px,110.00px) rotate(22.920deg);}
+55.556%{transform:translate(68.52px,110.00px) rotate(21.842deg);}
+56.944%{transform:translate(68.24px,110.00px) rotate(20.583deg);}
+58.333%{transform:translate(68.00px,110.00px) rotate(19.156deg);}
+59.722%{transform:translate(67.82px,110.00px) rotate(17.577deg);}
+61.111%{transform:translate(67.70px,110.00px) rotate(15.865deg);}
+62.5%{transform:translate(67.63px,110.00px) rotate(14.036deg);}
+63.889%{transform:translate(67.63px,110.00px) rotate(12.111deg);}
+65.278%{transform:translate(67.68px,110.00px) rotate(10.108deg);}
+66.667%{transform:translate(67.80px,110.00px) rotate(8.045deg);}
+68.056%{transform:translate(67.97px,110.00px) rotate(5.940deg);}
+69.444%{transform:translate(68.20px,110.00px) rotate(3.810deg);}
+70.833%{transform:translate(68.49px,110.00px) rotate(1.671deg);}
+72.222%{transform:translate(68.82px,110.00px) rotate(-0.460deg);}
+73.611%{transform:translate(69.21px,110.00px) rotate(-2.571deg);}
+75%{transform:translate(69.65px,110.00px) rotate(-4.648deg);}
+76.389%{transform:translate(70.13px,110.00px) rotate(-6.677deg);}
+77.778%{transform:translate(70.64px,110.00px) rotate(-8.647deg);}
+79.167%{transform:translate(71.19px,110.00px) rotate(-10.546deg);}
+80.556%{transform:translate(71.77px,110.00px) rotate(-12.363deg);}
+81.944%{transform:translate(72.38px,110.00px) rotate(-14.085deg);}
+83.333%{transform:translate(73.00px,110.00px) rotate(-15.704deg);}
+84.722%{transform:translate(73.64px,110.00px) rotate(-17.206deg);}
+86.111%{transform:translate(74.29px,110.00px) rotate(-18.583deg);}
+87.5%{transform:translate(74.95px,110.00px) rotate(-19.823deg);}
+88.889%{transform:translate(75.61px,110.00px) rotate(-20.917deg);}
+90.278%{transform:translate(76.26px,110.00px) rotate(-21.855deg);}
+91.667%{transform:translate(76.91px,110.00px) rotate(-22.628deg);}
+93.056%{transform:translate(77.54px,110.00px) rotate(-23.231deg);}
+94.444%{transform:translate(78.15px,110.00px) rotate(-23.657deg);}
+95.833%{transform:translate(78.74px,110.00px) rotate(-23.902deg);}
+97.222%{transform:translate(79.31px,110.00px) rotate(-23.965deg);}
+98.611%{transform:translate(79.84px,110.00px) rotate(-23.847deg);}
+100%{transform:translate(80.33px,110.00px) rotate(-23.549deg);}
+ }
+          @keyframes valveMove { 0%{transform:translate(80.33px,110.00px);}
+1.389%{transform:translate(80.79px,110.00px);}
+2.778%{transform:translate(81.20px,110.00px);}
+4.167%{transform:translate(81.56px,110.00px);}
+5.556%{transform:translate(81.88px,110.00px);}
+6.944%{transform:translate(82.15px,110.00px);}
+8.333%{transform:translate(82.36px,110.00px);}
+9.722%{transform:translate(82.52px,110.00px);}
+11.111%{transform:translate(82.62px,110.00px);}
+12.5%{transform:translate(82.66px,110.00px);}
+13.889%{transform:translate(82.65px,110.00px);}
+15.278%{transform:translate(82.57px,110.00px);}
+16.667%{transform:translate(82.44px,110.00px);}
+18.056%{transform:translate(82.25px,110.00px);}
+19.444%{transform:translate(82.01px,110.00px);}
+20.833%{transform:translate(81.71px,110.00px);}
+22.222%{transform:translate(81.37px,110.00px);}
+23.611%{transform:translate(80.97px,110.00px);}
+25%{transform:translate(80.53px,110.00px);}
+26.389%{transform:translate(80.06px,110.00px);}
+27.778%{transform:translate(79.54px,110.00px);}
+29.167%{transform:translate(78.99px,110.00px);}
+30.556%{transform:translate(78.42px,110.00px);}
+31.944%{transform:translate(77.83px,110.00px);}
+33.333%{transform:translate(77.22px,110.00px);}
+34.722%{transform:translate(76.59px,110.00px);}
+36.111%{transform:translate(75.96px,110.00px);}
+37.5%{transform:translate(75.33px,110.00px);}
+38.889%{transform:translate(74.69px,110.00px);}
+40.278%{transform:translate(74.06px,110.00px);}
+41.667%{transform:translate(73.44px,110.00px);}
+43.056%{transform:translate(72.83px,110.00px);}
+44.444%{transform:translate(72.24px,110.00px);}
+45.833%{transform:translate(71.67px,110.00px);}
+47.222%{transform:translate(71.12px,110.00px);}
+48.611%{transform:translate(70.60px,110.00px);}
+50%{transform:translate(70.11px,110.00px);}
+51.389%{transform:translate(69.65px,110.00px);}
+52.778%{transform:translate(69.23px,110.00px);}
+54.167%{transform:translate(68.86px,110.00px);}
+55.556%{transform:translate(68.52px,110.00px);}
+56.944%{transform:translate(68.24px,110.00px);}
+58.333%{transform:translate(68.00px,110.00px);}
+59.722%{transform:translate(67.82px,110.00px);}
+61.111%{transform:translate(67.70px,110.00px);}
+62.5%{transform:translate(67.63px,110.00px);}
+63.889%{transform:translate(67.63px,110.00px);}
+65.278%{transform:translate(67.68px,110.00px);}
+66.667%{transform:translate(67.80px,110.00px);}
+68.056%{transform:translate(67.97px,110.00px);}
+69.444%{transform:translate(68.20px,110.00px);}
+70.833%{transform:translate(68.49px,110.00px);}
+72.222%{transform:translate(68.82px,110.00px);}
+73.611%{transform:translate(69.21px,110.00px);}
+75%{transform:translate(69.65px,110.00px);}
+76.389%{transform:translate(70.13px,110.00px);}
+77.778%{transform:translate(70.64px,110.00px);}
+79.167%{transform:translate(71.19px,110.00px);}
+80.556%{transform:translate(71.77px,110.00px);}
+81.944%{transform:translate(72.38px,110.00px);}
+83.333%{transform:translate(73.00px,110.00px);}
+84.722%{transform:translate(73.64px,110.00px);}
+86.111%{transform:translate(74.29px,110.00px);}
+87.5%{transform:translate(74.95px,110.00px);}
+88.889%{transform:translate(75.61px,110.00px);}
+90.278%{transform:translate(76.26px,110.00px);}
+91.667%{transform:translate(76.91px,110.00px);}
+93.056%{transform:translate(77.54px,110.00px);}
+94.444%{transform:translate(78.15px,110.00px);}
+95.833%{transform:translate(78.74px,110.00px);}
+97.222%{transform:translate(79.31px,110.00px);}
+98.611%{transform:translate(79.84px,110.00px);}
+100%{transform:translate(80.33px,110.00px);}
+ }
+          @keyframes unionMove { 0%{transform:translate(112.29px,183.34px) rotate(5.029deg);}
+1.389%{transform:translate(112.14px,183.60px) rotate(4.831deg);}
+2.778%{transform:translate(111.73px,183.95px) rotate(4.570deg);}
+4.167%{transform:translate(111.06px,184.37px) rotate(4.252deg);}
+5.556%{transform:translate(110.13px,184.85px) rotate(3.888deg);}
+6.944%{transform:translate(108.96px,185.37px) rotate(3.490deg);}
+8.333%{transform:translate(107.55px,185.93px) rotate(3.069deg);}
+9.722%{transform:translate(105.91px,186.50px) rotate(2.636deg);}
+11.111%{transform:translate(104.04px,187.08px) rotate(2.204deg);}
+12.5%{transform:translate(101.97px,187.64px) rotate(1.783deg);}
+13.889%{transform:translate(99.70px,188.16px) rotate(1.386deg);}
+15.278%{transform:translate(97.24px,188.65px) rotate(1.022deg);}
+16.667%{transform:translate(94.60px,189.07px) rotate(0.701deg);}
+18.056%{transform:translate(91.81px,189.43px) rotate(0.432deg);}
+19.444%{transform:translate(88.88px,189.70px) rotate(0.223deg);}
+20.833%{transform:translate(85.82px,189.89px) rotate(0.080deg);}
+22.222%{transform:translate(82.66px,189.99px) rotate(0.008deg);}
+23.611%{transform:translate(79.43px,189.99px) rotate(0.011deg);}
+25%{transform:translate(76.13px,189.88px) rotate(0.091deg);}
+26.389%{transform:translate(72.80px,189.67px) rotate(0.248deg);}
+27.778%{transform:translate(69.47px,189.36px) rotate(0.480deg);}
+29.167%{transform:translate(66.16px,188.96px) rotate(0.781deg);}
+30.556%{transform:translate(62.90px,188.48px) rotate(1.146deg);}
+31.944%{transform:translate(59.72px,187.92px) rotate(1.566deg);}
+33.333%{transform:translate(56.64px,187.31px) rotate(2.029deg);}
+34.722%{transform:translate(53.71px,186.66px) rotate(2.521deg);}
+36.111%{transform:translate(50.93px,185.98px) rotate(3.030deg);}
+37.5%{transform:translate(48.34px,185.31px) rotate(3.537deg);}
+38.889%{transform:translate(45.96px,184.66px) rotate(4.028deg);}
+40.278%{transform:translate(43.80px,184.06px) rotate(4.485deg);}
+41.667%{transform:translate(41.90px,183.52px) rotate(4.892deg);}
+43.056%{transform:translate(40.26px,183.07px) rotate(5.234deg);}
+44.444%{transform:translate(38.89px,182.72px) rotate(5.500deg);}
+45.833%{transform:translate(37.81px,182.48px) rotate(5.678deg);}
+47.222%{transform:translate(37.03px,182.37px) rotate(5.762deg);}
+48.611%{transform:translate(36.54px,182.39px) rotate(5.748deg);}
+50%{transform:translate(36.37px,182.54px) rotate(5.637deg);}
+51.389%{transform:translate(36.50px,182.81px) rotate(5.430deg);}
+52.778%{transform:translate(36.95px,183.20px) rotate(5.137deg);}
+54.167%{transform:translate(37.70px,183.68px) rotate(4.767deg);}
+55.556%{transform:translate(38.76px,184.26px) rotate(4.334deg);}
+56.944%{transform:translate(40.11px,184.89px) rotate(3.853deg);}
+58.333%{transform:translate(41.75px,185.57px) rotate(3.341deg);}
+59.722%{transform:translate(43.66px,186.26px) rotate(2.817deg);}
+61.111%{transform:translate(45.83px,186.95px) rotate(2.298deg);}
+62.5%{transform:translate(48.23px,187.61px) rotate(1.801deg);}
+63.889%{transform:translate(50.84px,188.22px) rotate(1.342deg);}
+65.278%{transform:translate(53.64px,188.76px) rotate(0.936deg);}
+66.667%{transform:translate(56.60px,189.21px) rotate(0.594deg);}
+68.056%{transform:translate(59.69px,189.57px) rotate(0.324deg);}
+69.444%{transform:translate(62.88px,189.82px) rotate(0.133deg);}
+70.833%{transform:translate(66.15px,189.97px) rotate(0.026deg);}
+72.222%{transform:translate(69.47px,190.00px) rotate(0.002deg);}
+73.611%{transform:translate(72.80px,189.92px) rotate(0.061deg);}
+75%{transform:translate(76.13px,189.74px) rotate(0.198deg);}
+76.389%{transform:translate(79.43px,189.46px) rotate(0.409deg);}
+77.778%{transform:translate(82.67px,189.09px) rotate(0.686deg);}
+79.167%{transform:translate(85.83px,188.65px) rotate(1.019deg);}
+80.556%{transform:translate(88.90px,188.14px) rotate(1.399deg);}
+81.944%{transform:translate(91.85px,187.59px) rotate(1.814deg);}
+83.333%{transform:translate(94.66px,187.01px) rotate(2.252deg);}
+84.722%{transform:translate(97.31px,186.42px) rotate(2.700deg);}
+86.111%{transform:translate(99.79px,185.83px) rotate(3.146deg);}
+87.5%{transform:translate(102.08px,185.26px) rotate(3.576deg);}
+88.889%{transform:translate(104.17px,184.73px) rotate(3.978deg);}
+90.278%{transform:translate(106.04px,184.25px) rotate(4.339deg);}
+91.667%{transform:translate(107.69px,183.84px) rotate(4.648deg);}
+93.056%{transform:translate(109.10px,183.51px) rotate(4.896deg);}
+94.444%{transform:translate(110.25px,183.28px) rotate(5.075deg);}
+95.833%{transform:translate(111.16px,183.14px) rotate(5.180deg);}
+97.222%{transform:translate(111.80px,183.10px) rotate(5.207deg);}
+98.611%{transform:translate(112.18px,183.17px) rotate(5.156deg);}
+100%{transform:translate(112.29px,183.34px) rotate(5.029deg);}
+ }
+          @keyframes liftLinkMove { 0%{transform:translate(339.53px,66.57px) rotate(115.902deg);}
+1.389%{transform:translate(339.53px,66.57px) rotate(115.371deg);}
+2.778%{transform:translate(339.53px,66.57px) rotate(114.852deg);}
+4.167%{transform:translate(339.53px,66.57px) rotate(114.349deg);}
+5.556%{transform:translate(339.53px,66.57px) rotate(113.866deg);}
+6.944%{transform:translate(339.53px,66.57px) rotate(113.404deg);}
+8.333%{transform:translate(339.53px,66.57px) rotate(112.968deg);}
+9.722%{transform:translate(339.53px,66.57px) rotate(112.560deg);}
+11.111%{transform:translate(339.53px,66.57px) rotate(112.183deg);}
+12.5%{transform:translate(339.53px,66.57px) rotate(111.840deg);}
+13.889%{transform:translate(339.53px,66.57px) rotate(111.532deg);}
+15.278%{transform:translate(339.53px,66.57px) rotate(111.262deg);}
+16.667%{transform:translate(339.53px,66.57px) rotate(111.029deg);}
+18.056%{transform:translate(339.53px,66.57px) rotate(110.837deg);}
+19.444%{transform:translate(339.53px,66.57px) rotate(110.685deg);}
+20.833%{transform:translate(339.53px,66.57px) rotate(110.573deg);}
+22.222%{transform:translate(339.53px,66.57px) rotate(110.502deg);}
+23.611%{transform:translate(339.53px,66.57px) rotate(110.470deg);}
+25%{transform:translate(339.53px,66.57px) rotate(110.479deg);}
+26.389%{transform:translate(339.53px,66.57px) rotate(110.526deg);}
+27.778%{transform:translate(339.53px,66.57px) rotate(110.612deg);}
+29.167%{transform:translate(339.53px,66.57px) rotate(110.734deg);}
+30.556%{transform:translate(339.53px,66.57px) rotate(110.893deg);}
+31.944%{transform:translate(339.53px,66.57px) rotate(111.086deg);}
+33.333%{transform:translate(339.53px,66.57px) rotate(111.314deg);}
+34.722%{transform:translate(339.53px,66.57px) rotate(111.574deg);}
+36.111%{transform:translate(339.53px,66.57px) rotate(111.866deg);}
+37.5%{transform:translate(339.53px,66.57px) rotate(112.189deg);}
+38.889%{transform:translate(339.53px,66.57px) rotate(112.542deg);}
+40.278%{transform:translate(339.53px,66.57px) rotate(112.923deg);}
+41.667%{transform:translate(339.53px,66.57px) rotate(113.330deg);}
+43.056%{transform:translate(339.53px,66.57px) rotate(113.764deg);}
+44.444%{transform:translate(339.53px,66.57px) rotate(114.221deg);}
+45.833%{transform:translate(339.53px,66.57px) rotate(114.700deg);}
+47.222%{transform:translate(339.53px,66.57px) rotate(115.199deg);}
+48.611%{transform:translate(339.53px,66.57px) rotate(115.715deg);}
+50%{transform:translate(339.53px,66.57px) rotate(116.246deg);}
+51.389%{transform:translate(339.53px,66.57px) rotate(116.787deg);}
+52.778%{transform:translate(339.53px,66.57px) rotate(117.336deg);}
+54.167%{transform:translate(339.53px,66.57px) rotate(117.887deg);}
+55.556%{transform:translate(339.53px,66.57px) rotate(118.436deg);}
+56.944%{transform:translate(339.53px,66.57px) rotate(118.979deg);}
+58.333%{transform:translate(339.53px,66.57px) rotate(119.509deg);}
+59.722%{transform:translate(339.53px,66.57px) rotate(120.021deg);}
+61.111%{transform:translate(339.53px,66.57px) rotate(120.509deg);}
+62.5%{transform:translate(339.53px,66.57px) rotate(120.967deg);}
+63.889%{transform:translate(339.53px,66.57px) rotate(121.389deg);}
+65.278%{transform:translate(339.53px,66.57px) rotate(121.771deg);}
+66.667%{transform:translate(339.53px,66.57px) rotate(122.106deg);}
+68.056%{transform:translate(339.53px,66.57px) rotate(122.390deg);}
+69.444%{transform:translate(339.53px,66.57px) rotate(122.621deg);}
+70.833%{transform:translate(339.53px,66.57px) rotate(122.794deg);}
+72.222%{transform:translate(339.53px,66.57px) rotate(122.909deg);}
+73.611%{transform:translate(339.53px,66.57px) rotate(122.965deg);}
+75%{transform:translate(339.53px,66.57px) rotate(122.960deg);}
+76.389%{transform:translate(339.53px,66.57px) rotate(122.897deg);}
+77.778%{transform:translate(339.53px,66.57px) rotate(122.776deg);}
+79.167%{transform:translate(339.53px,66.57px) rotate(122.601deg);}
+80.556%{transform:translate(339.53px,66.57px) rotate(122.373deg);}
+81.944%{transform:translate(339.53px,66.57px) rotate(122.096deg);}
+83.333%{transform:translate(339.53px,66.57px) rotate(121.775deg);}
+84.722%{transform:translate(339.53px,66.57px) rotate(121.412deg);}
+86.111%{transform:translate(339.53px,66.57px) rotate(121.011deg);}
+87.5%{transform:translate(339.53px,66.57px) rotate(120.578deg);}
+88.889%{transform:translate(339.53px,66.57px) rotate(120.117deg);}
+90.278%{transform:translate(339.53px,66.57px) rotate(119.630deg);}
+91.667%{transform:translate(339.53px,66.57px) rotate(119.124deg);}
+93.056%{transform:translate(339.53px,66.57px) rotate(118.602deg);}
+94.444%{transform:translate(339.53px,66.57px) rotate(118.069deg);}
+95.833%{transform:translate(339.53px,66.57px) rotate(117.528deg);}
+97.222%{transform:translate(339.53px,66.57px) rotate(116.984deg);}
+98.611%{transform:translate(339.53px,66.57px) rotate(116.441deg);}
+100%{transform:translate(339.53px,66.57px) rotate(115.902deg);}
+ }
+          
+
+          .a-w1    { animation: wheel1Spin var(--dur) linear infinite var(--delay); }
+          .a-w2    { animation: wheel2Spin var(--dur) linear infinite var(--delay); }
+          .a-coup  { animation: couplingMove var(--dur) linear infinite var(--delay); }
+          .a-xh    { animation: crossheadMove var(--dur) linear infinite var(--delay); }
+          .a-main  { animation: mainRodMove var(--dur) linear infinite var(--delay); }
+          .a-link  { animation: expLinkMove var(--dur) linear infinite var(--delay); }
+          .a-ecc   { animation: eccRodMove var(--dur) linear infinite var(--delay); }
+          .a-rad   { animation: radRodMove var(--dur) linear infinite var(--delay); }
+          .a-comb  { animation: combMove var(--dur) linear infinite var(--delay); }
+          .a-valv  { animation: valveMove var(--dur) linear infinite var(--delay); }
+          .a-union { animation: unionMove var(--dur) linear infinite var(--delay); }
+          .a-lift  { animation: liftLinkMove var(--dur) linear infinite var(--delay); }
+          .a-rail  { animation: railRoll calc(var(--dur) / 8) linear infinite var(--delay); }
+          
+  </style>
+
+  <clipPath id="canvas-clip"><rect x="0" y="0" width="640" height="296"></rect></clipPath>
+  <clipPath id="piston-clip"><rect x="34" y="132" width="200" height="40"></rect></clipPath>
+  <clipPath id="valve-clip"><rect x="34" y="96" width="120" height="28"></rect></clipPath>
+
+  <!-- Metallic & Painted Gradients -->
+  <radialGradient id="tire-steel" cx="0.45" cy="0.32" r="0.65">
+    <stop offset="0%" stop-color="#dfe6ee"></stop>
+    <stop offset="55%" stop-color="#8b949e"></stop>
+    <stop offset="100%" stop-color="#454c56"></stop>
+  </radialGradient>
+  <linearGradient id="white-tire" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ffffff"></stop>
+    <stop offset="52%" stop-color="#f2f4f7"></stop>
+    <stop offset="100%" stop-color="#cdd4de"></stop>
+  </linearGradient>
+  <linearGradient id="cast-iron" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#3a404b"></stop>
+    <stop offset="50%" stop-color="#22262e"></stop>
+    <stop offset="100%" stop-color="#13161b"></stop>
+  </linearGradient>
+  <linearGradient id="hub-steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#757e8c"></stop>
+    <stop offset="50%" stop-color="#3c434f"></stop>
+    <stop offset="100%" stop-color="#1c2027"></stop>
+  </linearGradient>
+  <linearGradient id="cw-red" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#f24e3a"></stop>
+    <stop offset="50%" stop-color="#e34432"></stop>
+    <stop offset="100%" stop-color="#b52515"></stop>
+  </linearGradient>
+  <linearGradient id="forged-steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#dae2eb"></stop>
+    <stop offset="35%" stop-color="#a8b3c1"></stop>
+    <stop offset="75%" stop-color="#6c7685"></stop>
+    <stop offset="100%" stop-color="#444c58"></stop>
+  </linearGradient>
+  <linearGradient id="polished-bar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f4f7fa"></stop>
+    <stop offset="45%" stop-color="#b2bcc9"></stop>
+    <stop offset="100%" stop-color="#58616e"></stop>
+  </linearGradient>
+  <linearGradient id="rail-head" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#edf2f7"></stop>
+    <stop offset="55%" stop-color="#9ca6b4"></stop>
+    <stop offset="100%" stop-color="#4c5563"></stop>
+  </linearGradient>
+  <linearGradient id="brass-bearing" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#ecc870"></stop>
+    <stop offset="55%" stop-color="#b88c32"></stop>
+    <stop offset="100%" stop-color="#765616"></stop>
+  </linearGradient>
+</defs>
+
+<g clip-path="url(#canvas-clip)">
+  <!-- Optional Dark Background (Removed when Transparent BG is ON) -->
+  <rect x="0" y="0" width="640" height="296" fill="#121316"></rect>
+
+  <!-- 1. CAST-IRON BRAKE SHOES (Behind wheel planes) -->
+  
+          <g id="brake-shoes" fill="#1d2129" stroke="#0c0e13" stroke-width="1.2">
+            <!-- W1 rear/inner brake block & hanger -->
+            <path d="M 326 164 A 112 112 0 0 1 312 214 L 323 219 A 123 123 0 0 0 338 166 Z"></path>
+            <line x1="330" y1="166" x2="334" y2="128" stroke="#2c323d" stroke-width="5" stroke-linecap="round"></line>
+            <circle cx="330" cy="188" r="3.5" fill="#e34432"></circle>
+            <!-- W2 front/inner brake block & hanger -->
+            <path d="M 378 164 A 112 112 0 0 0 392 214 L 381 219 A 123 123 0 0 1 366 166 Z"></path>
+            <line x1="374" y1="166" x2="370" y2="128" stroke="#2c323d" stroke-width="5" stroke-linecap="round"></line>
+            <circle cx="374" cy="188" r="3.5" fill="#e34432"></circle>
+          </g>
+
+  <!-- 2. TWO COUPLED DRIVING WHEELS -->
+  
+        <g class="a-w1">
+          <!-- Dark cast-steel inner flange (r = 114.5) tucked behind rail head -->
+          <circle cx="0" cy="0" r="114.5" fill="#1d2028" stroke="#0a0c10" stroke-width="1"></circle>
+          <!-- Machined steel outer running tread (r = 109.5) -->
+          <circle cx="0" cy="0" r="109.5" fill="url(#tire-steel)" stroke="#232730" stroke-width="0.8"></circle>
+          <!-- White-painted enamel tire band (r = 97..107.5) -->
+          <circle cx="0" cy="0" r="107.5" fill="url(#white-tire)" stroke="#9aa4b2" stroke-width="0.7"></circle>
+          <!-- Inner tire shadow lip & wheel center cavity -->
+          <circle cx="0" cy="0" r="97" fill="#14171d" stroke="#0a0c10" stroke-width="1.3"></circle>
+          <!-- 14 Tapered Cast-Iron Spokes -->
+          
+            <g transform="rotate(0.00)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(25.71)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(51.43)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(77.14)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(102.86)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(128.57)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(154.29)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(180.00)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(205.71)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(231.43)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(257.14)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(282.86)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(308.57)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(334.29)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+          <!-- Asymmetric Vermilion-Red Crescent Counterweight -->
+          <path d="M -67.03 69.42 A 96.5 96.5 0 0 1 -67.03 -69.42 L -46.54 -48.20 A 67 67 0 0 0 -46.54 48.20 Z" fill="url(#cw-red)" stroke="#74150a" stroke-width="1.3"></path>
+          <path d="M -67.76 62.23 A 92 92 0 0 1 -67.76 -62.23" fill="none" stroke="#ff7c6e" stroke-width="1.2" opacity="0.5"></path>
+          <path d="M -53.24 46.97 A 71 71 0 0 1 -53.24 -46.97" fill="none" stroke="#6e140a" stroke-width="1.1" opacity="0.7"></path>
+          <!-- Integral Cast Teardrop Crankpin Boss (hub r=25 to crankpin R_c=38) -->
+          <path d="M 0 -25 L 40 -13.5 A 13.5 13.5 0 0 1 40 13.5 L 0 25 A 25 25 0 0 1 0 -25 Z" fill="url(#cast-iron)" stroke="#0b0e13" stroke-width="1.3"></path>
+          <!-- Central Axle Hub, Recessed Grease Ring & 6 Hex Bolts -->
+          <circle cx="0" cy="0" r="25" fill="url(#hub-steel)" stroke="#0c0f14" stroke-width="1.3"></circle>
+          <circle cx="0" cy="0" r="19.5" fill="none" stroke="#181c24" stroke-width="1.1"></circle>
+          <circle cx="16.00" cy="0.00" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="8.00" cy="13.86" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="-8.00" cy="13.86" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="-16.00" cy="0.00" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="-8.00" cy="-13.86" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="8.00" cy="-13.86" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle>
+          <circle cx="0" cy="0" r="10.5" fill="#2c323c" stroke="#626b7a" stroke-width="1.2"></circle>
+          <polygon points="0,-5.5 4.8,-2.8 4.8,2.8 0,5.5 -4.8,2.8 -4.8,-2.8" fill="#98a2b0" stroke="#171b22" stroke-width="0.8"></polygon>
+          <!-- Crankpin Base Collar at (38, 0) -->
+          <circle cx="38" cy="0" r="10" fill="#464f5c" stroke="#11151b" stroke-width="1.3"></circle>
+          <circle cx="38" cy="0" r="4.5" fill="#e34432"></circle>
+        </g>
+  
+        <g class="a-w2">
+          <!-- Dark cast-steel inner flange (r = 114.5) tucked behind rail head -->
+          <circle cx="0" cy="0" r="114.5" fill="#1d2028" stroke="#0a0c10" stroke-width="1"></circle>
+          <!-- Machined steel outer running tread (r = 109.5) -->
+          <circle cx="0" cy="0" r="109.5" fill="url(#tire-steel)" stroke="#232730" stroke-width="0.8"></circle>
+          <!-- White-painted enamel tire band (r = 97..107.5) -->
+          <circle cx="0" cy="0" r="107.5" fill="url(#white-tire)" stroke="#9aa4b2" stroke-width="0.7"></circle>
+          <!-- Inner tire shadow lip & wheel center cavity -->
+          <circle cx="0" cy="0" r="97" fill="#14171d" stroke="#0a0c10" stroke-width="1.3"></circle>
+          <!-- 14 Tapered Cast-Iron Spokes -->
+          
+            <g transform="rotate(0.00)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(25.71)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(51.43)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(77.14)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(102.86)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(128.57)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(154.29)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(180.00)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(205.71)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(231.43)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(257.14)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(282.86)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(308.57)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+            <g transform="rotate(334.29)">
+              <polygon points="-4.3,-24 4.3,-24 2.7,-96.5 -2.7,-96.5" fill="url(#cast-iron)" stroke="#0b0d12" stroke-width="0.6"></polygon>
+              <line x1="0" y1="-27" x2="0" y2="-93" stroke="#535c6b" stroke-width="1.05" opacity="0.48"></line>
+            </g>
+          <!-- Asymmetric Vermilion-Red Crescent Counterweight -->
+          <path d="M -51.14 81.84 A 96.5 96.5 0 0 1 -51.14 -81.84 L -31.80 -50.88 A 60 60 0 0 0 -31.80 50.88 Z" fill="url(#cw-red)" stroke="#74150a" stroke-width="1.3"></path>
+          <path d="M -53.34 74.96 A 92 92 0 0 1 -53.34 -74.96" fill="none" stroke="#ff7c6e" stroke-width="1.2" opacity="0.5"></path>
+          <path d="M -38.14 51.39 A 64 64 0 0 1 -38.14 -51.39" fill="none" stroke="#6e140a" stroke-width="1.1" opacity="0.7"></path>
+          <!-- Integral Cast Teardrop Crankpin Boss (hub r=25 to crankpin R_c=38) -->
+          <path d="M 0 -25 L 40 -13.5 A 13.5 13.5 0 0 1 40 13.5 L 0 25 A 25 25 0 0 1 0 -25 Z" fill="url(#cast-iron)" stroke="#0b0e13" stroke-width="1.3"></path>
+          <!-- Central Axle Hub, Recessed Grease Ring & 6 Hex Bolts -->
+          <circle cx="0" cy="0" r="25" fill="url(#hub-steel)" stroke="#0c0f14" stroke-width="1.3"></circle>
+          <circle cx="0" cy="0" r="19.5" fill="none" stroke="#181c24" stroke-width="1.1"></circle>
+          <circle cx="16.00" cy="0.00" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="8.00" cy="13.86" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="-8.00" cy="13.86" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="-16.00" cy="0.00" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="-8.00" cy="-13.86" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle><circle cx="8.00" cy="-13.86" r="1.8" fill="#9aa4b2" stroke="#111419" stroke-width="0.6"></circle>
+          <circle cx="0" cy="0" r="10.5" fill="#2c323c" stroke="#626b7a" stroke-width="1.2"></circle>
+          <polygon points="0,-5.5 4.8,-2.8 4.8,2.8 0,5.5 -4.8,2.8 -4.8,-2.8" fill="#98a2b0" stroke="#171b22" stroke-width="0.8"></polygon>
+          <!-- Crankpin Base Collar at (38, 0) -->
+          <circle cx="38" cy="0" r="10" fill="#464f5c" stroke="#11151b" stroke-width="1.3"></circle>
+          <circle cx="38" cy="0" r="4.5" fill="#e34432"></circle>
+        </g>
+
+  <!-- 3. MINIMAL ZERO-SLIP STEEL RAIL (In front of lower flange, tangent to tread at y=261.5) -->
+  
+          <g id="minimal-rail" clip-path="url(#canvas-clip)">
+            <g class="a-rail">
+              
+            <rect x="-169.65" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="-165.65" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="-84.82" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="-80.82" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="0.00" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="4.00" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="84.82" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="88.82" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="169.65" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="173.65" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="254.47" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="258.47" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="339.29" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="343.29" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="424.12" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="428.12" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="508.94" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="512.94" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="593.76" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="597.76" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="678.58" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="682.58" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="763.41" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="767.41" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            <rect x="848.23" y="276.5" width="22" height="6" rx="1.2" fill="#282c36" stroke="#12141a" stroke-width="0.8"></rect>
+            <rect x="852.23" y="273.5" width="14" height="3.5" rx="0.8" fill="#5e6775"></rect>
+          
+            </g>
+            <rect x="0" y="261.5" width="640" height="4.8" fill="url(#rail-head)"></rect>
+            <rect x="0" y="266.3" width="640" height="6.5" fill="#2c323c"></rect>
+            <rect x="0" y="272.8" width="640" height="4.2" fill="#525b68"></rect>
+            <line x1="0" y1="262.2" x2="640" y2="262.2" stroke="#ffffff" stroke-width="1" opacity="0.68"></line>
+          </g>
+
+  <!-- 4. COUPLING ROD (SIDE ROD) — Pure Circular Translation (Origin at P1) -->
+  <g class="a-coup">
+    <rect x="0" y="-8" width="276" height="16" rx="3.5" fill="url(#forged-steel)" stroke="#151920" stroke-width="1.2"></rect>
+    <rect x="18" y="-3.2" width="240" height="6.4" rx="1.8" fill="#464e5a" stroke="#2c323c" stroke-width="0.8"></rect>
+    <!-- Left Bolted Boss + Brass Oil Cup -->
+    <rect x="-3.5" y="-18" width="7" height="4.8" rx="1" fill="url(#brass-bearing)" stroke="#2b210b" stroke-width="0.7"></rect>
+    <circle cx="0" cy="0" r="13.5" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.2"></circle>
+    <circle cx="0" cy="0" r="8" fill="url(#brass-bearing)" stroke="#2c220c" stroke-width="1"></circle>
+    <circle cx="0" cy="0" r="4.2" fill="#e34432"></circle>
+    <!-- Right Bolted Boss + Brass Oil Cup -->
+    <rect x="272.5" y="-18" width="7" height="4.8" rx="1" fill="url(#brass-bearing)" stroke="#2b210b" stroke-width="0.7"></rect>
+    <circle cx="276" cy="0" r="13.5" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.2"></circle>
+    <circle cx="276" cy="0" r="8" fill="url(#brass-bearing)" stroke="#2c220c" stroke-width="1"></circle>
+    <circle cx="276" cy="0" r="4.2" fill="#e34432"></circle>
+  </g>
+
+  <!-- 5. DUAL HORIZONTAL SLIDEBARS, STUFFING BOX & ALLIGATOR CROSSHEAD -->
+  <g id="slidebar-assembly">
+    <!-- Compact Cylinder Stuffing-Box Gland (x = 26..60, NO boiler/cylinder) -->
+    <rect x="26" y="128" width="32" height="48" rx="3" fill="#232832" stroke="#0d1015" stroke-width="1.3"></rect>
+    <rect x="54" y="141" width="7" height="22" rx="1.2" fill="url(#brass-bearing)" stroke="#2b210b" stroke-width="0.9"></rect>
+    <!-- Minimal Right Slidebar Hanger -->
+    <rect x="220" y="126" width="9" height="52" rx="2" fill="#1f242c" stroke="#0d1015" stroke-width="1.1"></rect>
+    <!-- Upper (y=132) & Lower (y=172) Machined Steel Slidebars -->
+    <rect x="58" y="129" width="168" height="6" rx="1.2" fill="url(#polished-bar)" stroke="#1b2028" stroke-width="0.9"></rect>
+    <rect x="58" y="169" width="168" height="6" rx="1.2" fill="url(#polished-bar)" stroke="#1b2028" stroke-width="0.9"></rect>
+  </g>
+
+  <!-- Polished Chrome-Steel Piston Rod (Clipped into Stuffing Box at x = 34) -->
+  <g clip-path="url(#piston-clip)">
+    <g class="a-xh">
+      <rect x="-165" y="-4.8" width="165" height="9.6" fill="url(#polished-bar)" stroke="#1d222b" stroke-width="0.9"></rect>
+    </g>
+  </g>
+
+  <!-- Alligator Crosshead Body, Bronze Slippers, Oil Cup & Drop-Arm to A=(x_h, 190) -->
+  <g class="a-xh">
+    <!-- Forged Crosshead Drop-Arm down to y = +38 (world y = 190) -->
+    <path d="M -5 12 L 5 12 L 4 41 A 4 4 0 0 1 -4 41 Z" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.1"></path>
+    <circle cx="0" cy="38" r="4.2" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+    <!-- Bronze-Lined Upper & Lower Slipper Blocks -->
+    <rect x="-20" y="-19.5" width="40" height="7" rx="1.8" fill="url(#brass-bearing)" stroke="#2b210b" stroke-width="1"></rect>
+    <rect x="-20" y="12.5" width="40" height="7" rx="1.8" fill="url(#brass-bearing)" stroke="#2b210b" stroke-width="1"></rect>
+    <!-- Top Brass Oil Cup -->
+    <rect x="-3.5" y="-24" width="7" height="4.5" rx="1" fill="url(#brass-bearing)" stroke="#2b210b" stroke-width="0.7"></rect>
+    <!-- Heavy Steel Crosshead Body -->
+    <rect x="-16" y="-13" width="32" height="26" rx="3.5" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.2"></rect>
+    <circle cx="0" cy="0" r="7.5" fill="url(#brass-bearing)" stroke="#2c220c" stroke-width="1.1"></circle>
+    <circle cx="0" cy="0" r="3.8" fill="#e34432"></circle>
+  </g>
+
+  <!-- 6. MAIN CONNECTING ROD (L = 340, Vermilion Recessed Flute + Bolted Big-End) -->
+  <g class="a-main">
+    <!-- Tapered Forged Steel I-Beam -->
+    <polygon points="0,-6.8 322,-12 322,12 0,6.8" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.2"></polygon>
+    <!-- Iconic Vermilion-Red Recessed Flute Channel with Bevel Shadow -->
+    <polygon points="16,-3 310,-5.8 310,5.8 16,3" fill="#e03e2d" stroke="#75170e" stroke-width="0.85"></polygon>
+    <line x1="18" y1="2.4" x2="308" y2="4.9" stroke="#ff7c6e" stroke-width="0.8" opacity="0.6"></line>
+    <!-- Forked Little-End at Crosshead Wrist Pin -->
+    <circle cx="0" cy="0" r="9.5" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.2"></circle>
+    <circle cx="0" cy="0" r="4.4" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+    <!-- Massive Bolted Big-End Strap, Exposed Brass Block, Tapered Cotter Key & Oil Cup -->
+    <rect x="336" y="-21" width="8" height="4.8" rx="1" fill="url(#brass-bearing)" stroke="#2b210b" stroke-width="0.8"></rect>
+    <polygon points="315,-20 319.5,-20 318.5,20 315,20" fill="#9aa4b2" stroke="#14181f" stroke-width="0.9"></polygon>
+    <rect x="319" y="-16.5" width="42" height="33" rx="3.5" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.3"></rect>
+    <rect x="329" y="-10.5" width="22" height="21" rx="2" fill="url(#brass-bearing)" stroke="#382a0e" stroke-width="0.9"></rect>
+    <circle cx="324.5" cy="-10.5" r="2" fill="#2c323c"></circle>
+    <circle cx="324.5" cy="10.5" r="2" fill="#2c323c"></circle>
+    <circle cx="340" cy="0" r="6" fill="#e34432" stroke="#6b150b" stroke-width="1"></circle>
+  </g>
+
+  <!-- 7. COMPLETE WALSCHAERTS VALVE GEAR -->
+  
+          <!-- Minimal Dark Cast-Iron Motion Bracket Behind Expansion Link -->
+          <g id="motion-bracket">
+            <path d="M 336 68 L 360 68 L 357 106 A 9 9 0 0 1 339 106 Z" fill="#1e222a" stroke="#0d1015" stroke-width="1.2"></path>
+          </g>
+
+          <!-- Compact Upper Valve-Chest Stuffing-Box Gland (x = 26..52, y = 110) -->
+          <g id="valve-chest-gland">
+            <rect x="26" y="99" width="22" height="22" rx="2.5" fill="#232832" stroke="#0e1117" stroke-width="1.2"></rect>
+            <rect x="46" y="103" width="6" height="14" rx="1.2" fill="url(#brass-bearing)" stroke="#2b210b" stroke-width="0.8"></rect>
+          </g>
+
+          <!-- Polished Horizontal Valve Spindle (Clipped cleanly into gland at x = 34) -->
+          <g clip-path="url(#valve-clip)">
+            <g class="a-valv">
+              <rect x="-70" y="-3.2" width="70" height="6.4" fill="url(#polished-bar)" stroke="#1b2028" stroke-width="0.9"></rect>
+            </g>
+          </g>
+
+          <!-- Reversing Shaft & Lifting Arm (O_rev = (318, 52)) -->
+          <g id="reversing-shaft" transform="translate(318, 52)">
+            <rect x="-7" y="-12" width="14" height="16" rx="2" fill="#1e222a" stroke="#0c0e13" stroke-width="1"></rect>
+            <g transform="rotate(34.09)">
+              <rect x="-4" y="-4" width="34" height="8" rx="3" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.1"></rect>
+              <circle cx="26" cy="0" r="4.2" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+            </g>
+            <circle cx="0" cy="0" r="5.5" fill="#3a414c" stroke="#11151b" stroke-width="1.1"></circle>
+            <circle cx="0" cy="0" r="2.6" fill="#e34432"></circle>
+          </g>
+
+          <!-- Reversing Lifting Link (L_pin -> Radius Rod Lifting Lug U) -->
+          <g class="a-lift">
+            <rect x="-2.6" y="-2.6" width="51.24" height="5.2" rx="2" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1"></rect>
+            <circle cx="0" cy="0" r="3.6" fill="#e34432" stroke="#6b150b" stroke-width="0.8"></circle>
+            <circle cx="51.24" cy="0" r="3.6" fill="#e34432" stroke="#6b150b" stroke-width="0.8"></circle>
+          </g>
+
+          <!-- Curved Slotted Expansion Link (Pivot at (0,0), Tail at (0, 50)) -->
+          <g class="a-link">
+            <path d="M -5.26 -30 Q -8 0 -5.26 30 L -5.5 54 A 5.5 5.5 0 0 0 5.5 54 L 7.74 30 Q 6 0 7.74 -30 Z" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.2"></path>
+            <!-- Curved Slot (Concave Left, R = 274) -->
+            <path d="M 1.24 -26 A 274 274 0 0 0 1.24 26" fill="none" stroke="#12151c" stroke-width="5.2" stroke-linecap="round"></path>
+            <!-- Central Trunnion Pin -->
+            <circle cx="0" cy="0" r="5.2" fill="#e34432" stroke="#6b150b" stroke-width="1"></circle>
+            <!-- Bottom Tail Pin at (0, 50) -->
+            <circle cx="0" cy="50" r="4.8" fill="#3a414c" stroke="#11151b" stroke-width="1"></circle>
+            <circle cx="0" cy="50" r="2.4" fill="#e34432"></circle>
+          </g>
+
+          <!-- Eccentric Rod (T -> E, L_ecc = 142.056) -->
+          <g class="a-ecc">
+            <rect x="0" y="-3.6" width="142.056" height="7.2" rx="2.5" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.1"></rect>
+            <line x1="12" y1="0" x2="130.056" y2="0" stroke="#646e7d" stroke-width="1.3"></line>
+            <circle cx="0" cy="0" r="4.2" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+            <circle cx="142.056" cy="0" r="4.5" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+          </g>
+
+          <!-- Radius Rod (Authored along -X from Die Block D(0,0) to R_pin(-274,0)) -->
+          <g class="a-rad">
+            <!-- Die Block riding inside expansion link slot -->
+            <rect x="-6" y="-6.5" width="12" height="13" rx="2" fill="url(#brass-bearing)" stroke="#2b210b" stroke-width="1"></rect>
+            <!-- Forged Radius Rod Bar -->
+            <rect x="-274" y="-3.5" width="274" height="7" rx="2.5" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.1"></rect>
+            <line x1="-260" y1="0" x2="-14" y2="0" stroke="#6b7585" stroke-width="1.2"></line>
+            <!-- Lifting Lug at x = -32 -->
+            <circle cx="-32" cy="0" r="4.4" fill="#3a414c" stroke="#11151b" stroke-width="1"></circle>
+            <circle cx="-32" cy="0" r="2.2" fill="#e34432"></circle>
+            <!-- Die Block Pin & Front R_pin -->
+            <circle cx="0" cy="0" r="3.8" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+            <circle cx="-274" cy="0" r="4.2" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+          </g>
+
+          <!-- Union Link (B_pin -> Crosshead Drop-Arm A, L_union = 76) -->
+          <g class="a-union">
+            <rect x="0" y="-3.4" width="76" height="6.8" rx="2.5" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.1"></rect>
+            <circle cx="0" cy="0" r="4" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+            <circle cx="76" cy="0" r="4" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+          </g>
+
+          <!-- Combination Lever (Pivot V_pin=(0,0), R_pin=(0,-12), B_pin=(0,+80)) -->
+          <g class="a-comb">
+            <polygon points="-4.5,-16 4.5,-16 3.8,84 -3.8,84" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.2"></polygon>
+            <circle cx="0" cy="-12" r="4.4" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+            <circle cx="0" cy="0" r="4.8" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+            <circle cx="0" cy="80" r="4.4" fill="#e34432" stroke="#6b150b" stroke-width="0.9"></circle>
+          </g>
+
+          <!-- Return Crank (Eccentric Crank) Bolted to W2 Crankpin P2 (Rotates with W2) -->
+          <g class="a-w2">
+            <path d="M 38 -6.5 L -2 12.5 A 6.5 6.5 0 0 0 5 24 L 42 7.5 A 7.5 7.5 0 0 0 38 -6.5 Z" fill="url(#forged-steel)" stroke="#14181f" stroke-width="1.2"></path>
+            <circle cx="38" cy="0" r="5.8" fill="#e34432" stroke="#6b150b" stroke-width="1"></circle>
+            <circle cx="0" cy="19" r="5.2" fill="#3a414c" stroke="#11151b" stroke-width="1.1"></circle>
+            <circle cx="0" cy="19" r="2.8" fill="#e34432"></circle>
+          </g>
+        
+</g></svg>
