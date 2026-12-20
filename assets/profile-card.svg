@@ -2,7 +2,7 @@
 <svg id="profileCardSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" width="860" height="300" role="img" aria-label="Shubham Ranwase GitHub Profile Card with animated Walschaerts steam locomotive driving wheels">
 <defs>
   <style id="card-kinematic-css">
-          :root { --dur: 2.80s; }
+          :root { --dur: 3.20s; }
           @keyframes w1Spin { 0%{transform:translate(196px,148px) rotate(360deg);} 100%{transform:translate(196px,148px) rotate(0deg);} }
           @keyframes w2Spin { 0%{transform:translate(486px,148px) rotate(360deg);} 100%{transform:translate(486px,148px) rotate(0deg);} }
           @keyframes railRoll { 0%{transform:translate(0px,0px);} 100%{transform:translate(90.321px,0px);} }
@@ -254,6 +254,4 @@
 </g>
 
 <!-- RIGHT PANEL: DYNAMICALLY CENTERED & EDITABLE -->
-<g id="right-panel-group">
-  <g clip-path="url(#rightPanelClip)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><text x="496" y="127" fill="#e34432" font-size="10" font-weight="600" letter-spacing="1.4">SHUBHAMRANWASE</text><text x="496" y="157" fill="#e6edf3" font-size="21" font-weight="700">hi, i'm <tspan fill="#e34432">shubham</tspan></text><text x="496" y="177" fill="#c9d1d9" font-size="12.5" font-weight="500">full-stack &amp; ml engineer · mumbai</text></g>
-</g></svg>
+<g id="right-panel-group"><g clip-path="url(#rightPanelClip)" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><text x="496" y="111" fill="#e6edf3" font-size="21" font-weight="700">hi, i'm <tspan fill="#e34432">shubham</tspan></text><text x="496" y="131" fill="#c9d1d9" font-size="12.5" font-weight="500">full-stack engineer</text><line x1="496" y1="149" x2="838" y2="149" stroke="#232a38" stroke-width="1"></line><text x="496" y="178" fill="#8b949e" font-size="10.5" font-weight="600" letter-spacing="0.8">STACK</text><text x="572" y="178" fill="#e6edf3" font-size="11.5">MERN · Python · Java</text><text x="496" y="206" fill="#8b949e" font-size="10.5" font-weight="600" letter-spacing="0.8">OPEN TO</text><text x="572" y="206" fill="#e6edf3" font-size="11.5">Internships / SDE / Full-stack roles</text></g></g></svg>
