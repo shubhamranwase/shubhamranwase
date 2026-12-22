@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" width="860" height="310" role="img" aria-label="Shubham Ranwase GitHub Profile Card">
+<defs>
+  <style><![CDATA[
+    
+                @keyframes sl0 {
+                  0% { opacity: 1; }
+                  30.53% { opacity: 1; }
+                  33.33% { opacity: 0; }
+                  97.20% { opacity: 0; }
+                  100% { opacity: 1; }
+                }
+                @keyframes pb0 {
+                  0% { transform: translateX(-52px); }
+                  30.53% { transform: translateX(0px); }
+                  33.33% { transform: translateX(0px); opacity: 0.25; }
+                  33.43% { transform: translateX(-52px); opacity: 1; }
+                  100% { transform: translateX(-52px); }
+                }
+              
+              .sl-0 { animation: sl0 15s linear infinite; }
+              .fl-0 { animation: sl0 15s linear infinite; }
+              .pb-0 { animation: pb0 15s linear infinite; }
+            
+                @keyframes sl1 {
+                  0% { opacity: 0; }
+                  33.23% { opacity: 0; }
+                  36.13% { opacity: 1; }
+                  63.87% { opacity: 1; }
+                  66.67% { opacity: 0; }
+                  100% { opacity: 0; }
+                }
+                @keyframes pb1 {
+                  0% { transform: translateX(-52px); }
+                  33.33% { transform: translateX(-52px); }
+                  63.87% { transform: translateX(0px); }
+                  66.67% { transform: translateX(0px); opacity: 0.25; }
+                  66.77% { transform: translateX(-52px); opacity: 1; }
+                  100% { transform: translateX(-52px); }
+                }
+              
+              .sl-1 { animation: sl1 15s linear infinite; }
+              .fl-1 { animation: sl1 15s linear infinite; }
+              .pb-1 { animation: pb1 15s linear infinite; }
+            
+                @keyframes sl2 {
+                  0% { opacity: 0; }
+                  66.57% { opacity: 0; }
+                  69.47% { opacity: 1; }
+                  97.2% { opacity: 1; }
+                  100% { opacity: 0; }
+                  100% { opacity: 0; }
+                }
+                @keyframes pb2 {
+                  0% { transform: translateX(-52px); }
+                  66.67% { transform: translateX(-52px); }
+                  97.2% { transform: translateX(0px); }
+                  100% { transform: translateX(0px); opacity: 0.25; }
+                  100% { transform: translateX(-52px); opacity: 1; }
+                  100% { transform: translateX(-52px); }
+                }
+              
+              .sl-2 { animation: sl2 15s linear infinite; }
+              .fl-2 { animation: sl2 15s linear infinite; }
+              .pb-2 { animation: pb2 15s linear infinite; }
+            
+    
+          /* PixelPoison */
+          @keyframes ppWipe { 0%,18%{transform:translateX(0px);} 48%,68%{transform:translateX(-254px);} 92%,100%{transform:translateX(0px);} }
+          @keyframes ppPill { 0%,18%{transform:translateX(0px);} 48%,68%{transform:translateX(100px);} 92%,100%{transform:translateX(0px);} }
+          @keyframes ppThumb { 0%,10%{transform:translateX(-18px);} 30%,100%{transform:translateX(0px);} }
+          .pp-art-wipe { animation: ppWipe 5s ease-in-out infinite; }
+          .pp-pill-hl { animation: ppPill 5s ease-in-out infinite; }
+          .pp-thumb { animation: ppThumb 5s ease-out infinite; }
+
+          /* AWS Security Monitor */
+          @keyframes awsBar1 { 0%,15%{transform:translateY(0px);} 35%{transform:translateY(8px);} 55%,100%{transform:translateY(0px);} }
+          @keyframes awsBar2 { 0%,20%{transform:translateY(0px);} 42%{transform:translateY(12px);} 62%,100%{transform:translateY(0px);} }
+          @keyframes awsBar3 { 0%,25%{transform:translateY(0px);} 48%{transform:translateY(6px);} 68%,100%{transform:translateY(0px);} }
+          @keyframes awsBar4 { 0%,30%{transform:translateY(0px);} 54%{transform:translateY(10px);} 74%,100%{transform:translateY(0px);} }
+          @keyframes awsCrit { 0%,100%{opacity:1;} 50%{opacity:0.65;} }
+          @keyframes awsLog { 0%,12%{opacity:0.3;transform:translateY(6px);} 28%,100%{opacity:1;transform:translateY(0px);} }
+          .aws-bar-rise-1 { animation: awsBar1 5s ease-in-out infinite; }
+          .aws-bar-rise-2 { animation: awsBar2 5s ease-in-out infinite; }
+          .aws-bar-rise-3 { animation: awsBar3 5s ease-in-out infinite; }
+          .aws-bar-rise-4 { animation: awsBar4 5s ease-in-out infinite; }
+          .aws-crit-pulse { animation: awsCrit 5s ease-in-out infinite; }
+          .aws-log-glide { animation: awsLog 5s ease-out infinite; }
+
+          /* MERN Auth Starter */
+          @keyframes mernS1 { 0%,44%{opacity:1;} 50%,94%{opacity:0;} 100%{opacity:1;} }
+          @keyframes mernS2 { 0%,44%{opacity:0;} 50%,94%{opacity:1;} 100%{opacity:0;} }
+          @keyframes mernD1 { 0%,52%{opacity:0;} 56%,100%{opacity:1;} }
+          @keyframes mernD2 { 0%,57%{opacity:0;} 61%,100%{opacity:1;} }
+          @keyframes mernD3 { 0%,62%{opacity:0;} 66%,100%{opacity:1;} }
+          @keyframes mernD4 { 0%,67%{opacity:0;} 71%,100%{opacity:1;} }
+          @keyframes mernD5 { 0%,72%{opacity:0;} 76%,100%{opacity:1;} }
+          @keyframes mernD6 { 0%,77%{opacity:0;} 81%,100%{opacity:1;} }
+          .mern-step-1 { animation: mernS1 5s linear infinite; }
+          .mern-step-2 { animation: mernS2 5s linear infinite; }
+          .mern-d-1 { animation: mernD1 5s linear infinite; }
+          .mern-d-2 { animation: mernD2 5s linear infinite; }
+          .mern-d-3 { animation: mernD3 5s linear infinite; }
+          .mern-d-4 { animation: mernD4 5s linear infinite; }
+          .mern-d-5 { animation: mernD5 5s linear infinite; }
+          .mern-d-6 { animation: mernD6 5s linear infinite; }
+
+          /* handyChef */
+          @keyframes chefC { 0%,10%{opacity:0.45;} 25%,100%{opacity:1;} }
+          @keyframes chefS1 { 0%,15%{opacity:0;transform:translateY(4px);} 28%,100%{opacity:1;transform:translateY(0px);} }
+          @keyframes chefS2 { 0%,32%{opacity:0;transform:translateY(4px);} 45%,100%{opacity:1;transform:translateY(0px);} }
+          @keyframes chefS3 { 0%,50%{opacity:0;transform:translateY(4px);} 63%,100%{opacity:1;transform:translateY(0px);} }
+          @keyframes chefRing { 0%{stroke-dashoffset:0;} 100%{stroke-dashoffset:113.1;} }
+          .chef-c1 { animation: chefC 5s linear infinite; }
+          .chef-c2 { animation: chefC 5s linear infinite; }
+          .chef-c3 { animation: chefC 5s linear infinite; }
+          .chef-c4 { animation: chefC 5s linear infinite; }
+          .chef-s1 { animation: chefS1 5s ease-out infinite; }
+          .chef-s2 { animation: chefS2 5s ease-out infinite; }
+          .chef-s3 { animation: chefS3 5s ease-out infinite; }
+          .chef-ring { animation: chefRing 5s linear infinite; }
+        
+  ]]></style>
+  <clipPath id="stageClip"><rect x="18" y="18" width="478" height="244" rx="10"/></clipPath>
+  <clipPath id="ppCanvasClip"><rect x="224" y="96" width="254" height="124" rx="6"/></clipPath>
+  <clipPath id="awsChartClip"><rect x="358" y="106" width="122" height="56"/></clipPath>
+  <clipPath id="rightPanelClip"><rect x="516" y="18" width="328" height="274"/></clipPath>
+  <clipPath id="pbClip0"><rect x="328" y="280" width="52" height="2" rx="1"/></clipPath><clipPath id="pbClip1"><rect x="386" y="280" width="52" height="2" rx="1"/></clipPath><clipPath id="pbClip2"><rect x="444" y="280" width="52" height="2" rx="1"/></clipPath>
+</defs>
+
+<!-- Outer Card Shell -->
+<rect x="1" y="1" width="858" height="308" rx="14" fill="#111113" stroke="#26262B" stroke-width="1"/>
+
+<!-- LEFT SHOWCASE BAY: Framed Product Stage (x=18, y=18, w=478, h=244) -->
+<g clip-path="url(#stageClip)">
+  <g class="sl-0">
+          <!-- Outer Window (#121417) -->
+          <rect x="18" y="18" width="478" height="244" fill="#121417"/>
+          <!-- Top Bar (h=28, y=18..46) -->
+          <rect x="18" y="18" width="478" height="28" fill="#15181C"/>
+          <line x1="18" y1="46" x2="496" y2="46" stroke="#262B31" stroke-width="1"/>
+          <!-- Sage-bordered shield-grid icon -->
+          <rect x="28" y="24" width="16" height="16" rx="4" fill="#1E2428" stroke="#2E373C" stroke-width="1"/>
+          <rect x="31.5" y="27.5" width="3.5" height="3.5" fill="#4E8A6E"/>
+          <rect x="37" y="27.5" width="3.5" height="3.5" fill="#82B89D"/>
+          <rect x="31.5" y="33" width="3.5" height="3.5" fill="#82B89D"/>
+          <rect x="37" y="33" width="3.5" height="3.5" fill="#4E8A6E"/>
+          <text x="50" y="32.5" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">PixelPoison</text>
+          <text x="50" y="41.5" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.4">Latent-space adversarial protection</text>
+
+          <!-- Top-Right Light Toggle Pill -->
+          <rect x="444" y="24" width="42" height="15" rx="7.5" fill="#181B1F" stroke="#262B31" stroke-width="0.9"/>
+          <text x="465" y="33.8" text-anchor="middle" fill="#D1D5DB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.8">☀ Light</text>
+
+          <!-- Segmented Tabs Bar Below Header -->
+          <rect x="28" y="51" width="166" height="16" rx="4.5" fill="#181B1F" stroke="#262B31" stroke-width="0.9"/>
+          <rect x="30" y="53" width="84" height="12" rx="3" fill="#22272D"/>
+          <text x="72" y="61.5" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.8" font-weight="600">Protection Studio</text>
+          <text x="152" y="61.5" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.8">Model Evaluation</text>
+
+          <!-- Main Split Container (#181B1F, hairline #262B31) -->
+          <rect x="26" y="72" width="462" height="182" rx="8" fill="#181B1F" stroke="#262B31" stroke-width="1"/>
+
+          <!-- LEFT CONTROLS (x=36, w=178) -->
+          <text x="36" y="85" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.4" font-weight="600">Source Artwork</text>
+          <text x="214" y="85" text-anchor="end" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.5">Clear</text>
+
+          <!-- Compact Dashed Upload Box -->
+          <rect x="36" y="89" width="178" height="22" rx="4.5" fill="#121417" stroke="#2E353D" stroke-width="0.9" stroke-dasharray="3 2.5"/>
+          <text x="125" y="102.5" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.5">Choose a file or drag and drop</text>
+
+          <!-- Generic Filename Metadata Row -->
+          <rect x="36" y="115" width="178" height="16" rx="4" fill="#121417" stroke="#262B31" stroke-width="0.8"/>
+          <text x="42" y="125.5" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.6" font-weight="600">artwork_sample.png</text>
+          <text x="208" y="125.5" text-anchor="end" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.1">1024×768 · 4.2 MB</text>
+
+          <!-- Perturbation Strength -->
+          <text x="36" y="143" fill="#D1D5DB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.2" font-weight="600">Perturbation Strength (ε)</text>
+          <rect x="154" y="135" width="60" height="12" rx="3.5" fill="#121417" stroke="#262B31" stroke-width="0.8"/>
+          <text x="184" y="143.2" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.1">Standard (ε=16)</text>
+
+          <!-- Slider Track + Translating Sage Thumb -->
+          <line x1="38" y1="155" x2="212" y2="155" stroke="#2A3038" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="38" y1="155" x2="125" y2="155" stroke="#4E8A6E" stroke-width="2.2" stroke-linecap="round"/>
+          <g class="pp-thumb">
+            <circle cx="125" cy="155" r="3.8" fill="#4E8A6E" stroke="#181B1F" stroke-width="1.2"/>
+          </g>
+          <text x="38" y="166" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6">Minimal</text>
+          <text x="125" y="166" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6" font-weight="600">Standard</text>
+          <text x="212" y="166" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6">Max Disruption</text>
+
+          <!-- Solid Sage Button: Protect Artwork -->
+          <rect x="36" y="173" width="178" height="20" rx="4.5" fill="#4E8A6E"/>
+          <text x="125" y="185.5" text-anchor="middle" fill="#F9FAFB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.8" font-weight="600">Protect Artwork</text>
+
+          <!-- Bottom Tinted Confirmation Card (#14241E, border #244537) -->
+          <rect x="36" y="198" width="178" height="46" rx="5" fill="#14241E" stroke="#244537" stroke-width="1"/>
+          <circle cx="46" cy="211" r="4.2" fill="none" stroke="#4E8A6E" stroke-width="1.1"/>
+          <path d="M 44 211 L 45.5 212.5 L 48.2 209.5" fill="none" stroke="#4E8A6E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="54" y="213.5" fill="#8CC5A8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.4" font-weight="600">Protection Applied</text>
+          <text x="43" y="227" fill="#7AA38F" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.4">Sobel-masked PGD gradients applied</text>
+          <text x="43" y="237" fill="#5F8774" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.1">VAE + UNet latent perturbation</text>
+
+          <!-- RIGHT PREVIEW CANVAS (x=224, w=254) -->
+          <text x="224" y="85" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.4" font-weight="600">Preview Canvas</text>
+          <!-- 3-Option Segmented Pill: Shielded Art | Original | Noise Map (15x) -->
+          <rect x="320" y="76" width="158" height="15" rx="4" fill="#121417" stroke="#262B31" stroke-width="0.9"/>
+          <g class="pp-pill-hl">
+            <rect x="322" y="78" width="50" height="11" rx="2.8" fill="#232830"/>
+          </g>
+          <text x="347" y="86" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.3" font-weight="600">Shielded Art</text>
+          <text x="389" y="86" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.3">Original</text>
+          <text x="445" y="86" text-anchor="middle" fill="#D1D5DB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.3" font-weight="600">Noise Map (15x)</text>
+
+          <!-- Preview Canvas Frame (x=224, y=96, w=254, h=124, rx=6) -->
+          <rect x="224" y="96" width="254" height="124" rx="6" fill="#0B0D0F" stroke="#262B31" stroke-width="1"/>
+          <g clip-path="url(#ppCanvasClip)">
+            <!-- BASE LAYER: Dark #0B0D0F 15x Sobel Noise Map tracing exact archway/hill/botanical contours -->
+            <rect x="224" y="96" width="254" height="124" fill="#0B0D0F"/>
+            <!-- Fine speckled Sobel edge contours -->
+            <path d="M 224 182 Q 285 156 346 176 Q 412 152 478 174" fill="none" stroke="#6E8278" stroke-width="1.3" stroke-dasharray="1.5 2"/>
+            <path d="M 294 204 L 294 144 A 34 34 0 0 1 362 144 L 362 204" fill="none" stroke="#8C6E7C" stroke-width="1.5" stroke-dasharray="2 1.8"/>
+            <path d="M 304 204 L 304 148 A 24 24 0 0 1 352 148 L 352 204" fill="none" stroke="#5E8A74" stroke-width="1.2" stroke-dasharray="1.5 2"/>
+            <path d="M 224 204 L 478 204" fill="none" stroke="#4E8A6E" stroke-width="1.1" stroke-dasharray="2.5 2"/>
+            <!-- Botanical foreground Sobel contours -->
+            <path d="M 244 204 Q 254 180 268 188 M 258 204 Q 268 184 280 194 M 416 204 Q 428 178 446 190 M 436 204 Q 450 182 464 196" fill="none" stroke="#7A8A68" stroke-width="1.3" stroke-dasharray="1.5 2"/>
+            <rect x="404" y="102" width="66" height="14" rx="3" fill="#121417" stroke="#244537" stroke-width="0.8"/>
+            <text x="437" y="111.5" text-anchor="middle" fill="#8CC5A8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.4" font-weight="600">SOBEL 15x</text>
+
+            <!-- TOP LAYER: Original Minimalist Sunlit Archway & Hills (Wiped away via translateX) -->
+            <g class="pp-art-wipe">
+              <rect x="224" y="96" width="254" height="124" fill="#2A323A"/>
+              <!-- Muted distant hills -->
+              <path d="M 224 182 Q 285 156 346 176 Q 412 152 478 174 L 478 220 L 224 220 Z" fill="#3B4749"/>
+              <!-- Warm sunlit stone archway -->
+              <path d="M 294 204 L 294 144 A 34 34 0 0 1 362 144 L 362 204 Z" fill="#4E555A"/>
+              <path d="M 304 204 L 304 148 A 24 24 0 0 1 352 148 L 352 204 Z" fill="#C9B382" opacity="0.28"/>
+              <!-- Sunlit ground plane -->
+              <rect x="224" y="204" width="254" height="16" fill="#3F4745"/>
+              <!-- Diagonal ochre light shaft -->
+              <polygon points="348,144 374,144 328,220 288,220" fill="#E6D2A2" opacity="0.16"/>
+              <!-- Minimalist sage botanical foreground -->
+              <path d="M 244 204 Q 254 180 268 204 Z M 258 204 Q 268 184 280 204 Z" fill="#3B5B4B"/>
+              <path d="M 416 204 Q 428 178 446 204 Z M 436 204 Q 450 182 464 204 Z" fill="#345042"/>
+              <!-- Crisp 1.5px #4E8A6E Scanline at right edge -->
+              <line x1="477.2" y1="96" x2="477.2" y2="220" stroke="#4E8A6E" stroke-width="1.5"/>
+            </g>
+          </g>
+
+          <!-- Bottom Outline Button: Download Protected Image (PNG) -->
+          <rect x="224" y="226" width="254" height="19" rx="4.5" fill="#181B1F" stroke="#2D333B" stroke-width="1"/>
+          <text x="351" y="238" text-anchor="middle" fill="#D1D5DB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.2" font-weight="500">Download Protected Image (PNG)</text>
+        </g><g class="sl-1">
+          <!-- Outer Canvas (#0B101B) -->
+          <rect x="18" y="18" width="478" height="244" fill="#0B101B"/>
+
+          <!-- Top Bar (h=26, y=18..44) -->
+          <rect x="18" y="18" width="478" height="26" fill="#080C15"/>
+          <line x1="18" y1="44" x2="496" y2="44" stroke="#1F2937" stroke-width="1"/>
+          <!-- Geometric Blue Hexagonal BrandLogo -->
+          <polygon points="30,25 35,28 35,34 30,37 25,34 25,28" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1"/>
+          <text x="41" y="33.5" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700">AWS Security Monitor</text>
+          <text x="131" y="33.5" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.8">/ Overview</text>
+          <!-- Purple Mock Data Pill -->
+          <rect x="175" y="24" width="46" height="13" rx="6.5" fill="#1E1B4B" stroke="#4C1D95" stroke-width="0.8"/>
+          <text x="198" y="32.8" text-anchor="middle" fill="#A78BFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.4" font-weight="600">• Mock Data</text>
+          <!-- Right Controls: Synced · 30s | Send Alert | Refresh -->
+          <text x="394" y="33.2" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6">Synced · 30s</text>
+          <rect x="400" y="23.5" width="44" height="14.5" rx="3.5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+          <text x="422" y="33" text-anchor="middle" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.4" font-weight="500">Send Alert</text>
+          <rect x="448" y="23.5" width="40" height="14.5" rx="3.5" fill="#2563EB"/>
+          <text x="468" y="33" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.4" font-weight="600">Refresh</text>
+
+          <!-- Left Navigation Sidebar (w=88, x=18..106, y=44..262) -->
+          <rect x="18" y="44" width="88" height="218" fill="#080C15"/>
+          <line x1="106" y1="44" x2="106" y2="262" stroke="#1A2234" stroke-width="1"/>
+
+          <!-- MONITORING -->
+          <text x="26" y="56" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="600">MONITORING</text>
+          <rect x="23" y="60" width="78" height="15" rx="3.5" fill="#141E30" stroke="#1E3A5F" stroke-width="0.7"/>
+          <text x="29" y="70" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.8" font-weight="600">Overview</text>
+          <text x="29" y="84" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.6">GuardDuty</text>
+          <text x="97" y="84" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.2">3</text>
+          <text x="29" y="96" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.6">Security Hub</text>
+          <text x="97" y="96" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.2">2</text>
+
+          <!-- AUDIT & LOGS -->
+          <text x="26" y="112" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="600">AUDIT &amp; LOGS</text>
+          <text x="29" y="124" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.6">CloudTrail</text>
+          <text x="97" y="124" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.2">4</text>
+          <text x="29" y="136" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.6">CloudWatch</text>
+          <text x="97" y="136" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.2">2</text>
+
+          <!-- POSTURE -->
+          <line x1="25" y1="145" x2="99" y2="145" stroke="#1A2234" stroke-width="0.8"/>
+          <text x="26" y="156" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="600">POSTURE</text>
+          <text x="29" y="168" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.4">Active Threats</text>
+          <text x="97" y="168" text-anchor="end" fill="#F43F5E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.4" font-weight="700">3</text>
+          <text x="29" y="179" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.4">Archived</text>
+          <text x="97" y="179" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.4">1</text>
+          <text x="29" y="190" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.4">Login Events</text>
+          <text x="97" y="190" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.4">4</text>
+
+          <!-- REGIONS -->
+          <line x1="25" y1="199" x2="99" y2="199" stroke="#1A2234" stroke-width="0.8"/>
+          <text x="26" y="210" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="600">REGIONS</text>
+          <rect x="25" y="215" width="74" height="13" rx="3" fill="#111827" stroke="#1F2937" stroke-width="0.7"/>
+          <text x="30" y="223.8" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6">us-east-1</text>
+          <text x="94" y="223.8" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6">2</text>
+          <rect x="25" y="232" width="74" height="13" rx="3" fill="#111827" stroke="#1F2937" stroke-width="0.7"/>
+          <text x="30" y="240.8" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6">us-west-2</text>
+          <text x="94" y="240.8" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6">1</text>
+
+          <!-- MAIN CONSOLE BODY (x=114..488, w=374) -->
+          <!-- 5 KPI TILES IN ONE CRISP ROW (y=50..82, w=70.8 each, gap=5) -->
+          <g>
+            <!-- 1. Total Findings -->
+            <rect x="114" y="50" width="70.8" height="32" rx="4.5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+            <text x="120" y="60" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6">Total Findings</text>
+            <rect x="176" y="55" width="4" height="4" rx="1" fill="#3B82F6"/>
+            <text x="120" y="72.5" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">4</text>
+            <text x="120" y="79" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">3 act · 1 arc</text>
+
+            <!-- 2. Critical -->
+            <rect x="189.8" y="50" width="70.8" height="32" rx="4.5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+            <text x="195.8" y="60" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6">Critical</text>
+            <rect x="251.8" y="55" width="4" height="4" rx="1" fill="#F43F5E"/>
+            <text x="195.8" y="72.5" fill="#F43F5E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">1</text>
+            <text x="195.8" y="79" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">9.0–10.0</text>
+
+            <!-- 3. High -->
+            <rect x="265.6" y="50" width="70.8" height="32" rx="4.5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+            <text x="271.6" y="60" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6">High</text>
+            <rect x="327.6" y="55" width="4" height="4" rx="1" fill="#F97316"/>
+            <text x="271.6" y="72.5" fill="#F97316" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">1</text>
+            <text x="271.6" y="79" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">7.0–8.9</text>
+
+            <!-- 4. Medium -->
+            <rect x="341.4" y="50" width="70.8" height="32" rx="4.5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+            <text x="347.4" y="60" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6">Medium</text>
+            <rect x="403.4" y="55" width="4" height="4" rx="1" fill="#EAB308"/>
+            <text x="347.4" y="72.5" fill="#EAB308" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">1</text>
+            <text x="347.4" y="79" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">4.0–6.9</text>
+
+            <!-- 5. Low -->
+            <rect x="417.2" y="50" width="70.8" height="32" rx="4.5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+            <text x="423.2" y="60" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6">Low</text>
+            <rect x="479.2" y="55" width="4" height="4" rx="1" fill="#10B981"/>
+            <text x="423.2" y="72.5" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700">1</text>
+            <text x="423.2" y="79" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">0.1–3.9</text>
+          </g>
+
+          <!-- MIDDLE ROW (y=88..198, h=110) -->
+          <!-- Left: GuardDuty Threat Feed (4) (x=114, w=226) -->
+          <rect x="114" y="88" width="226" height="110" rx="5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+          <text x="122" y="100" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.2" font-weight="600">GuardDuty Threat Feed (4)</text>
+          <!-- Mini All | Active | Archived pills -->
+          <rect x="274" y="92" width="60" height="11" rx="3" fill="#0B101B" stroke="#1F2937" stroke-width="0.7"/>
+          <rect x="275.5" y="93.5" width="15" height="8" rx="2" fill="#1E293B"/>
+          <text x="283" y="99.5" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="5.4">All</text>
+          <text x="301" y="99.5" text-anchor="middle" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="5.4">Active</text>
+          <text x="322" y="99.5" text-anchor="middle" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="5.4">Arch</text>
+
+          <!-- 2x2 Grid of 4 Finding Cards -->
+          <!-- Top-Left: HIGH 8.5 -->
+          <rect x="121" y="107" width="104" height="41" rx="3.5" fill="#0D1320" stroke="#1F2937" stroke-width="0.8"/>
+          <rect x="121" y="107" width="2" height="41" rx="1" fill="#F97316"/>
+          <text x="127" y="116" fill="#FB923C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="700">HIGH · 8.5</text>
+          <text x="220" y="116" text-anchor="end" fill="#F97316" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">• ACTIVE</text>
+          <text x="127" y="128" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.6" font-weight="600">Unusual API call</text>
+          <text x="127" y="139" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6">us-east-1</text>
+
+          <!-- Top-Right: MEDIUM 6.0 -->
+          <rect x="230" y="107" width="104" height="41" rx="3.5" fill="#0D1320" stroke="#1F2937" stroke-width="0.8"/>
+          <rect x="230" y="107" width="2" height="41" rx="1" fill="#EAB308"/>
+          <text x="236" y="116" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="700">MEDIUM · 6.0</text>
+          <text x="329" y="116" text-anchor="end" fill="#EAB308" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">• ACTIVE</text>
+          <text x="236" y="128" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.6" font-weight="600">Brute force on EC2</text>
+          <text x="236" y="139" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6">us-west-2</text>
+
+          <!-- Bottom-Left: LOW 3.0 -->
+          <rect x="121" y="152" width="104" height="41" rx="3.5" fill="#0D1320" stroke="#1F2937" stroke-width="0.8"/>
+          <rect x="121" y="152" width="2" height="41" rx="1" fill="#10B981"/>
+          <text x="127" y="161" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="700">LOW · 3.0</text>
+          <text x="220" y="161" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">• ARCHIVED</text>
+          <text x="127" y="173" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.6" font-weight="600">Suspicious S3 access</text>
+          <text x="127" y="184" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6">eu-west-1</text>
+
+          <!-- Bottom-Right: CRITICAL 9.0 (subtle pulsing highlight) -->
+          <g class="aws-crit-pulse">
+            <rect x="230" y="152" width="104" height="41" rx="3.5" fill="#18111B" stroke="#F43F5E" stroke-width="0.85"/>
+          </g>
+          <rect x="230" y="152" width="2" height="41" rx="1" fill="#F43F5E"/>
+          <text x="236" y="161" fill="#FB7185" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="700">CRITICAL · 9.0</text>
+          <text x="329" y="161" text-anchor="end" fill="#F43F5E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">• ACTIVE</text>
+          <text x="236" y="173" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.6" font-weight="600">Crypto mining EC2</text>
+          <text x="236" y="184" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6">us-east-1</text>
+
+          <!-- Right: Severity Distribution (x=346, w=142) -->
+          <rect x="346" y="88" width="142" height="110" rx="5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+          <text x="354" y="100" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7" font-weight="600">Severity Distribution</text>
+          <text x="481" y="100" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6">Avg 6.6/10</text>
+
+          <!-- 4 Tall Bars rising smoothly via clipPath + translateY -->
+          <line x1="358" y1="162" x2="480" y2="162" stroke="#1F2937" stroke-width="0.9"/>
+          <text x="354" y="164" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.2">0</text>
+          <g clip-path="url(#awsChartClip)">
+            <g class="aws-bar-rise-1"><rect x="364" y="110" width="20" height="52" rx="2.5" fill="#F43F5E"/></g>
+            <g class="aws-bar-rise-2"><rect x="394" y="110" width="20" height="52" rx="2.5" fill="#F97316"/></g>
+            <g class="aws-bar-rise-3"><rect x="424" y="110" width="20" height="52" rx="2.5" fill="#EAB308"/></g>
+            <g class="aws-bar-rise-4"><rect x="454" y="110" width="20" height="52" rx="2.5" fill="#10B981"/></g>
+          </g>
+          <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.4" fill="#94A3B8" text-anchor="middle">
+            <text x="374" y="171">CRIT</text>
+            <text x="404" y="171">HIGH</text>
+            <text x="434" y="171">MED</text>
+            <text x="464" y="171">LOW</text>
+          </g>
+          <!-- Compact 2x2 Legend -->
+          <rect x="356" y="178" width="4" height="4" rx="1" fill="#F43F5E"/>
+          <text x="363" y="182" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.4">1 (25%)</text>
+          <rect x="418" y="178" width="4" height="4" rx="1" fill="#F97316"/>
+          <text x="425" y="182" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.4">1 (25%)</text>
+          <rect x="356" y="187" width="4" height="4" rx="1" fill="#EAB308"/>
+          <text x="363" y="191" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.4">1 (25%)</text>
+          <rect x="418" y="187" width="4" height="4" rx="1" fill="#10B981"/>
+          <text x="425" y="191" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.4">us-east-1 2</text>
+
+          <!-- BOTTOM ROW (y=204..256, h=52) -->
+          <!-- Left: CloudTrail — Recent Console Logins (4) (x=114, w=226) -->
+          <rect x="114" y="204" width="226" height="52" rx="5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+          <text x="122" y="216" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7" font-weight="600">CloudTrail — Recent Console Logins (4)</text>
+          <g class="aws-log-glide">
+            <!-- Row 1: admin -->
+            <rect x="122" y="222" width="32" height="11" rx="2.5" fill="#2A121C"/>
+            <text x="138" y="229.8" text-anchor="middle" fill="#FB7185" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="600">admin</text>
+            <text x="162" y="229.8" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.8">ConsoleLogin</text>
+            <text x="332" y="229.8" text-anchor="end" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.8">192.168.1.1</text>
+            <!-- Row 2: unknown-user -->
+            <rect x="122" y="238" width="52" height="11" rx="2.5" fill="#2A1A10"/>
+            <text x="148" y="245.8" text-anchor="middle" fill="#FB923C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.6" font-weight="600">unknown-user</text>
+            <text x="180" y="245.8" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.8">ConsoleLogin</text>
+            <text x="332" y="245.8" text-anchor="end" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.8">203.0.113.99</text>
+          </g>
+
+          <!-- Right: Security Hub Posture (2) (x=346, w=142) -->
+          <rect x="346" y="204" width="142" height="52" rx="5" fill="#111827" stroke="#1F2937" stroke-width="0.9"/>
+          <text x="354" y="216" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7" font-weight="600">Security Hub Posture (2)</text>
+          <rect x="354" y="222" width="24" height="10" rx="2" fill="#2A1A10"/>
+          <text x="366" y="229" text-anchor="middle" fill="#FB923C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.4" font-weight="700">HIGH</text>
+          <text x="383" y="229.2" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.2">S3 bucket public</text>
+          <rect x="354" y="238" width="32" height="10" rx="2" fill="#282310"/>
+          <text x="370" y="245" text-anchor="middle" fill="#FACC15" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="5.4" font-weight="700">MEDIUM</text>
+          <text x="391" y="245.2" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.2">MFA not enabled</text>
+        </g><g class="sl-2">
+          <!-- Crisp Off-White Page Canvas (#F5F6F5) -->
+          <rect x="18" y="18" width="478" height="244" fill="#F5F6F5"/>
+
+          <!-- STATE A: LOGIN PAGE (Exact match to login.jpg — NO top-right button!) -->
+          <g class="mern-step-1">
+            <!-- Top-Left Brand ONLY -->
+            <rect x="30" y="26" width="18" height="18" rx="5" fill="#111111"/>
+            <rect x="34" y="30" width="4.2" height="10" rx="2" fill="#FFFFFF"/>
+            <rect x="40" y="30" width="4.2" height="10" rx="2" fill="#4ADE80"/>
+            <text x="54" y="38.5" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">MERN Auth Starter</text>
+
+            <!-- Centered White Login Card (w=220, h=186) -->
+            <rect x="147" y="56" width="220" height="186" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <text x="257" y="80" text-anchor="middle" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Login</text>
+
+            <!-- Segmented Email | Phone Toggle Pill -->
+            <rect x="195" y="90" width="124" height="20" rx="6" fill="#F3F4F6"/>
+            <rect x="197" y="92" width="60" height="16" rx="4.5" fill="#111111"/>
+            <text x="227" y="102.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.5" font-weight="600">Email</text>
+            <text x="288" y="102.5" text-anchor="middle" fill="#374151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.5" font-weight="500">Phone</text>
+
+            <!-- Input 1: Email Address with Mail Outline Icon -->
+            <rect x="167" y="118" width="180" height="24" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <rect x="175" y="126.5" width="9" height="6.8" rx="1.2" fill="none" stroke="#6B7280" stroke-width="1"/>
+            <path d="M 175.5 127 L 179.5 130.2 L 183.5 127" fill="none" stroke="#6B7280" stroke-width="1"/>
+            <text x="190" y="132.8" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.8">dev@mernauth.io</text>
+
+            <!-- Input 2: Password with Padlock & Eye Outline Icons -->
+            <rect x="167" y="148" width="180" height="24" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <rect x="176" y="159" width="7" height="5.5" rx="1" fill="none" stroke="#6B7280" stroke-width="1"/>
+            <path d="M 177.5 159 L 177.5 157 A 2 2 0 0 1 181.5 157 L 181.5 159" fill="none" stroke="#6B7280" stroke-width="1"/>
+            <text x="190" y="163" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" letter-spacing="1.4">••••••••••</text>
+            <ellipse cx="337" cy="160" rx="4.5" ry="2.8" fill="none" stroke="#6B7280" stroke-width="1"/>
+            <circle cx="337" cy="160" r="1.2" fill="#6B7280"/>
+
+            <!-- Right-aligned Forgot Password? -->
+            <text x="347" y="182" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.8" font-weight="500">Forgot Password?</text>
+
+            <!-- Full-Width Solid #111111 Login Button -->
+            <rect x="167" y="189" width="180" height="25" rx="6" fill="#111111"/>
+            <text x="257" y="204.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.4" font-weight="600">Login</text>
+
+            <!-- Centered Footer: New here? Sign up -->
+            <text x="257" y="229" text-anchor="middle" fill="#6B7280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="7.2">New here? <tspan fill="#111111" font-weight="700">Sign up</tspan></text>
+          </g>
+
+          <!-- STATE B: VERIFY YOUR EMAIL PAGE (Exact match to verify-email.jpg — ONLY circular back-arrow!) -->
+          <g class="mern-step-2">
+            <!-- Top-Left Circular Back-Arrow Button ONLY (NO brand logo, NO login button) -->
+            <circle cx="38" cy="36" r="10.5" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <path d="M 41 36 L 35 36 M 37.8 33.2 L 35 36 L 37.8 38.8" fill="none" stroke="#111111" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- Centered White Verify Card (w=238, h=168) -->
+            <rect x="138" y="64" width="238" height="168" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+
+            <!-- Centered Light-Gray Envelope Badge -->
+            <rect x="244" y="76" width="26" height="26" rx="7" fill="#F3F4F6"/>
+            <rect x="250.5" y="84.5" width="13" height="9.5" rx="1.5" fill="none" stroke="#111111" stroke-width="1.25"/>
+            <path d="M 251 85.2 L 257 90 L 263 85.2" fill="none" stroke="#111111" stroke-width="1.25"/>
+
+            <text x="257" y="118" text-anchor="middle" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Verify Your Email</text>
+            <text x="257" y="130" text-anchor="middle" fill="#6B7280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.8">Enter the 6-digit verification code sent</text>
+            <text x="257" y="139" text-anchor="middle" fill="#6B7280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="6.8">to your email address.</text>
+
+            <!-- 6 Crisp White OTP Boxes (4 3 6 1 1 6) -->
+            
+            <rect x="166" y="148" width="25" height="28" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <text x="178.5" y="166.5" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" class="mern-d-1">4</text>
+          
+            <rect x="197" y="148" width="25" height="28" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <text x="209.5" y="166.5" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" class="mern-d-2">3</text>
+          
+            <rect x="228" y="148" width="25" height="28" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <text x="240.5" y="166.5" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" class="mern-d-3">6</text>
+          
+            <rect x="259" y="148" width="25" height="28" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <text x="271.5" y="166.5" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" class="mern-d-4">1</text>
+          
+            <rect x="290" y="148" width="25" height="28" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <text x="302.5" y="166.5" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" class="mern-d-5">1</text>
+          
+            <rect x="321" y="148" width="25" height="28" rx="6" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <text x="333.5" y="166.5" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" class="mern-d-6">6</text>
+          
+
+            <!-- Side-by-Side Verify (#111111) & Resend (#52525B) Buttons -->
+            <rect x="166" y="188" width="88" height="25" rx="6" fill="#111111"/>
+            <text x="210" y="203.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.2" font-weight="600">Verify</text>
+
+            <rect x="260" y="188" width="88" height="25" rx="6" fill="#52525B"/>
+            <text x="304" y="203.5" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.2" font-weight="600">Resend</text>
+          </g>
+        </g>
+</g>
+<rect x="18" y="18" width="478" height="244" rx="10" fill="none" stroke="#26262B" stroke-width="1"/>
+
+<!-- Quiet Architectural Footer Bar (y=272..292) -->
+<text x="20" y="284" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" class="fl-0">01 / 03 · PixelPoison</text><text x="20" y="284" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" class="fl-1">02 / 03 · AWS Security Monitor</text><text x="20" y="284" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="500" class="fl-2">03 / 03 · MERN Auth Starter</text>
+
+            <rect x="328" y="280" width="52" height="2" rx="1" fill="#27272D"/>
+            <g clip-path="url(#pbClip0)">
+              <rect x="328" y="280" width="52" height="2" rx="1" fill="#C9A46A" class="pb-0"/>
+            </g>
+          
+            <rect x="386" y="280" width="52" height="2" rx="1" fill="#27272D"/>
+            <g clip-path="url(#pbClip1)">
+              <rect x="386" y="280" width="52" height="2" rx="1" fill="#C9A46A" class="pb-1"/>
+            </g>
+          
+            <rect x="444" y="280" width="52" height="2" rx="1" fill="#27272D"/>
+            <g clip-path="url(#pbClip2)">
+              <rect x="444" y="280" width="52" height="2" rx="1" fill="#C9A46A" class="pb-2"/>
+            </g>
+          
+
+<!-- RIGHT PANEL (x=518..840, Vertically Auto-Centered) -->
+<g id="right-panel-group">
+  <g clip-path="url(#rightPanelClip)"><text x="518" y="104" fill="#F4F4F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.3">Shubham Ranwase</text><text x="518" y="124" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Full-Stack &amp; ML Engineer · Mumbai</text><line x1="518" y1="143" x2="840" y2="143" stroke="#26262B" stroke-width="1"/><text x="518" y="172" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">STACK</text><text x="584" y="172" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">MERN · Python · PyTorch · Java</text><text x="518" y="198" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">BUILT</text><text x="584" y="198" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">PixelPoison · AWS SOC · Auth Kit</text><text x="518" y="224" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8">FOCUS</text><text x="584" y="224" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Full-Stack Systems &amp; Applied ML</text></g>
+</g></svg>
